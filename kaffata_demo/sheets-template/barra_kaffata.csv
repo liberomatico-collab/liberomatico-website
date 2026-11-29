@@ -1,0 +1,19 @@
+id,tab,name,desc,price,activo
+bar-espresso,calientes,"Espresso","Extracción corta concentrada y crema dorada",5.50,SI
+bar-espresso-doble,calientes,"Espresso Doble","Doble carga de intensidad aromática",7.50,SI
+bar-cortado,calientes,"Cortado","Espresso equilibrado con leche texturizada",7.80,SI
+bar-americano-r,calientes,"Americano Regular","Extracción suave en taza regular",8.00,SI
+bar-americano-l,calientes,"Americano Large","Extracción suave en formato grande",9.80,SI
+bar-capuccino-r,calientes,"Capuccino Regular","Café, leche y espuma sedosa",8.90,SI
+bar-capuccino-l,calientes,"Capuccino Large","Formato grande de barra",12.50,SI
+bar-mocaccino-r,calientes,"Mocaccino Regular","Espresso, cacao, leche y espuma",9.90,SI
+bar-mocaccino-l,calientes,"Mocaccino Large","Formato grande de cacao y café",13.80,SI
+bar-latte-r,calientes,"Latte Regular","Leche cremosa con shot de especialidad",11.90,SI
+bar-latte-l,calientes,"Latte Large","Formato grande en barra",14.50,SI
+bar-carajillo-cal,calientes,"Carajillo Caliente","Espresso de autor fusionado con licor",22.00,SI
+bar-americano-frio,frias,"Americano Frío","Café filtrado sobre hielo cristalino",10.60,SI
+bar-latte-frio,frias,"Latte Frío","Shot espresso, leche fría y hielo",15.50,SI
+bar-espresso-tonic,frias,"Espresso Tonic","Burbujas cítricas y espresso de especialidad",16.00,SI
+bar-carajillo-frio,frias,"Carajillo Frío","Coctel frío de espresso agitado y licor",25.00,SI
+bar-extra-shot,extras,"Extra Shot de Espresso","Carga adicional de café de especialidad",3.90,SI
+bar-leche-avena,extras,"Leche de Avena","Opción vegetal cremosa para cualquier bebida",4.80,SI

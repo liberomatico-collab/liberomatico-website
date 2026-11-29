@@ -1,0 +1,10 @@
+GUÍA RÁPIDA: CONEXIÓN A GOOGLE SHEETS EN 4 PASOS
+
+1. Sube "origenes_kaffata.csv" y "barra_kaffata.csv" a un mismo libro de Google Sheets (en dos pestañas: "Origenes" y "Barra").
+2. En Google Sheets abre: Archivo -> Compartir -> Publicar en la web.
+3. Publica la pestaña "Origenes" en formato "Valores separados por comas (.csv)" y copia la URL generada; repite el paso con la pestaña "Barra".
+4. Pega ambas URLs dentro de SHEETS_CONFIG (originsCsvUrl y barCsvUrl) al inicio de demo-web/app.js.
+
+Notas operativas:
+- Para ocultar temporalmente un origen o bebida de la web, cambia su columna "activo" a PAUSADO.
+- Al dejar las URLs vacías en SHEETS_CONFIG, la web carga de manera inmediata desde los datos base integrados en app.js.
