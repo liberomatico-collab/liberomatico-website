@@ -1,0 +1,2254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D'Pelos Salón &amp; Spa Miraflores · El placer de engreírte y lucir espectacular</title>
+  <meta name="description" content="Del placer de un lavado sin apuros a un peinado irresistible en Miraflores. Salón oficial L'Oréal Professionnel, Bótox Capilar desde S/ 99.90 y estética facial abiertos los 7 días." />
+    <meta property="og:type" content="website" />
+  <meta property="og:title" content="D'Pelos Salón &amp; Spa Miraflores · El placer de engreírte y lucir espectacular" />
+  <meta property="og:description" content="Del placer de un lavado sin apuros a un peinado irresistible en Miraflores. Salón oficial L'Oréal Professionnel, Bótox Capilar desde S/ 99.90 y estética facial." />
+  <meta property="og:url" content="https://www.liberomatico.com/dpelos/" />
+  <meta property="og:image" content="https://www.liberomatico.com/dpelos/assets/img/og_preview_dpelos.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%234A1922'/%3E%3Ctext x='32' y='44' text-anchor='middle' fill='%23F0CFD4' font-family='Georgia,serif' font-size='34' font-weight='600'%3ED%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      /* Paleta pastel femenina elegante + vino ciruela suave */
+      --bg-plum-deep: #220e13;
+      --bg-plum: #3b1720;
+      --bg-plum-rich: #642431;
+      --bg-blush-light: #fcf7f6;
+      --bg-blush-soft: #f5e9e8;
+      --bg-petal: #eedcde;
+
+      --ink-light: #fdf9f8;
+      --ink-light-muted: #e5cfd2;
+      --ink-dark: #2a1217;
+      --ink-dark-muted: #6e5056;
+
+      /* Acentos pastel rosados elegantes (cero celeste) */
+      --rose-pastel: #eac2c8;
+      --rose-bright: #f4d6da;
+      --rose-mauve: #9c5966;
+
+      --hairline-dark: rgba(253, 249, 248, 0.18);
+      --hairline-light: rgba(42, 18, 23, 0.12);
+
+      --font-display: 'Didot', 'Bodoni MT', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+      --font-sans: 'Helvetica Neue', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+      /* Escala estricta de 3 tamaños en el cuerpo */
+      --text-h2: clamp(1.95rem, 3.2vw, 2.75rem);
+      --text-body: 1rem;
+      --text-sm: 0.875rem;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --container-pad: clamp(1.25rem, 4vw, 3.5rem);
+      --max-w: 1440px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-plum-deep);
+      color: var(--ink-light);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      line-height: 1.55;
+      background-color: var(--bg-blush-light);
+    }
+
+    img, svg, iframe {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =====================================================================
+       NAVIGATION: Single-line borderless over hero, soft velvet bar on scroll
+       ===================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 1.05rem var(--container-pad);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      background-color: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background-color 220ms var(--ease-out), border-color 220ms var(--ease-out), padding 220ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      padding: 0.72rem var(--container-pad);
+      background-color: rgba(34, 14, 19, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: var(--hairline-dark);
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--ink-light);
+      white-space: nowrap;
+    }
+
+    .brand-lockup svg {
+      width: 36px;
+      height: 33px;
+      flex-shrink: 0;
+      color: var(--ink-light);
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .brand-wordmark span {
+      color: var(--rose-pastel);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 2.4vw, 2.25rem);
+    }
+
+    .header-nav a {
+      font-size: var(--text-sm);
+      color: var(--ink-light);
+      opacity: 0.86;
+      transition: opacity 180ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .header-nav a:hover,
+    .header-nav a:focus-visible {
+      opacity: 1;
+      outline: none;
+    }
+
+    .nav-cta {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-dark);
+      background-color: var(--rose-pastel);
+      border: 0;
+      padding: 0.6rem 1.25rem;
+      border-radius: 2px;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .nav-cta:hover,
+    .nav-cta:focus-visible {
+      background-color: var(--rose-bright);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    /* =====================================================================
+       TALL DOWNWARD-SCROLLING HERO (360vh sticky editorial reel)
+       Soft rose-plum atmosphere + Transparent SVG Logo + 1/4 copy quadrant
+       ===================================================================== */
+    .tall-hero {
+      position: relative;
+      width: 100%;
+      height: 360vh;
+      background-color: var(--bg-plum-deep);
+    }
+
+    .tall-hero-sticky {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      background-color: var(--bg-plum-deep);
+    }
+
+    .hero-bg-stack {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .hero-bg-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 520ms var(--ease-out), transform 1000ms var(--ease-out);
+      will-change: opacity, transform;
+    }
+
+    .hero-bg-layer.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .hero-bg-layer img,
+    .hero-bg-layer video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: contrast(1.02) saturate(0.95);
+    }
+
+    .hero-bg-layer[data-slide="0"] img {
+      object-position: 62% 36%;
+    }
+
+    .hero-bg-layer[data-slide="1"] img {
+      object-position: 62% 32%;
+    }
+
+    .hero-bg-layer[data-slide="2"] img {
+      object-position: 54% 30%;
+      filter: brightness(0.88) contrast(1.03);
+    }
+
+    .hero-bg-layer[data-slide="3"] img {
+      object-position: 50% 48%;
+      filter: brightness(0.8) contrast(1.04) saturate(0.9);
+    }
+
+    /* Soft feminine velvet-rose atmospheric veil for palette coherence */
+    .hero-color-grade {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background:
+        linear-gradient(125deg, rgba(100, 36, 49, 0.34) 0%, rgba(34, 14, 19, 0.14) 54%, rgba(234, 194, 200, 0.14) 100%),
+        linear-gradient(180deg, rgba(34, 14, 19, 0.54) 0%, rgba(34, 14, 19, 0.06) 24%, rgba(34, 14, 19, 0.16) 66%, rgba(34, 14, 19, 0.78) 100%),
+        radial-gradient(ellipse at 14% 88%, rgba(34, 14, 19, 0.88) 0%, rgba(34, 14, 19, 0.56) 34%, rgba(34, 14, 19, 0) 64%);
+    }
+
+    /* Transparent SVG Logo floating cleanly in open upper-right visual space */
+    .hero-svg-logo {
+      grid-column: 2 / 3;
+      grid-row: 1 / 2;
+      z-index: 4;
+      align-self: start;
+      justify-self: end;
+      margin-top: clamp(5.25rem, 11vh, 7.5rem);
+      margin-right: var(--container-pad);
+      width: clamp(118px, 12.5vw, 180px);
+      color: var(--ink-light);
+      opacity: 0.95;
+      filter: drop-shadow(0 12px 28px rgba(34, 14, 19, 0.5));
+      pointer-events: none;
+      transition: transform 420ms var(--ease-out);
+    }
+
+    .hero-svg-logo svg {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Strictly 1/4 of viewport: Bottom-left quadrant copy only */
+    .hero-quadrant {
+      grid-column: 1 / 2;
+      grid-row: 2 / 3;
+      z-index: 5;
+      align-self: end;
+      justify-self: start;
+      width: 100%;
+      max-width: 30.5rem;
+      padding: 0 var(--container-pad) clamp(2.25rem, 6vh, 4.25rem) var(--container-pad);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.55rem, 4.35vw, 4.15rem);
+      font-weight: 500;
+      line-height: 0.97;
+      letter-spacing: -0.03em;
+      color: var(--ink-light);
+      margin: 0 0 0.95rem 0;
+    }
+
+    .hero-copy {
+      font-size: var(--text-body);
+      color: var(--ink-light-muted);
+      margin: 0 0 1.55rem 0;
+      max-width: 37ch;
+      line-height: 1.5;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink-dark);
+      background-color: var(--rose-pastel);
+      border: 0;
+      padding: 0.9rem 1.65rem;
+      border-radius: 2px;
+      transition: background-color 200ms var(--ease-out), transform 200ms var(--ease-out);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--rose-bright);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .btn-primary svg {
+      width: 16px;
+      height: 16px;
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .hero-rail {
+      position: absolute;
+      right: var(--container-pad);
+      bottom: clamp(2.25rem, 6vh, 4.25rem);
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .hero-rail button {
+      width: 3px;
+      height: 30px;
+      padding: 0;
+      border: 0;
+      background-color: rgba(253, 249, 248, 0.34);
+      transition: background-color 200ms var(--ease-out), height 220ms var(--ease-out);
+    }
+
+    .hero-rail button[aria-current="true"] {
+      background-color: var(--rose-pastel);
+      height: 50px;
+    }
+
+    /* =====================================================================
+       SECTION 2: LA EXPERIENCIA — 75% Visual / 25% Copy en Porcelana Rosada
+       ===================================================================== */
+    .differentials {
+      background-color: var(--bg-blush-light);
+      color: var(--ink-dark);
+      padding: clamp(4.5rem, 8vw, 7.5rem) var(--container-pad);
+    }
+
+    .section-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .diff-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: clamp(2rem, 4vw, 3.25rem);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: var(--text-h2);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin: 0;
+      max-width: 19ch;
+    }
+
+    .segmented-tabs {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      border: 1px solid var(--hairline-light);
+      background-color: var(--bg-blush-soft);
+      border-radius: 2px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .segmented-tabs button {
+      border: 0;
+      border-right: 1px solid var(--hairline-light);
+      background: transparent;
+      padding: 0.7rem 1.15rem;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-dark-muted);
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .segmented-tabs button:last-child {
+      border-right: 0;
+    }
+
+    .segmented-tabs button[aria-selected="true"] {
+      background-color: var(--bg-plum);
+      color: var(--ink-light);
+    }
+
+    .segmented-tabs button:hover:not([aria-selected="true"]) {
+      color: var(--ink-dark);
+      background-color: rgba(42, 18, 23, 0.05);
+    }
+
+    .stage-75-25 {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+      gap: clamp(1.5rem, 3.5vw, 3rem);
+      align-items: end;
+    }
+
+    .diff-canvas-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: var(--bg-plum-deep);
+      overflow: hidden;
+      border-radius: 2px;
+    }
+
+    .diff-panel {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.015);
+      transition: opacity 280ms var(--ease-out), transform 360ms var(--ease-out), visibility 280ms var(--ease-out);
+    }
+
+    .diff-panel.is-active {
+      opacity: 1;
+      visibility: visible;
+      transform: scale(1);
+    }
+
+    .diff-panel img,
+    .diff-panel svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .diff-panel::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(145deg, rgba(100, 36, 49, 0.18) 0%, rgba(234, 194, 200, 0.06) 55%, rgba(34, 14, 19, 0.22) 100%);
+      pointer-events: none;
+    }
+
+    .diff-panel[data-panel="2"]::after {
+      display: none;
+    }
+
+    .diff-copy-col {
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline-light);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .diff-copy-title {
+      font-family: var(--font-display);
+      font-size: var(--text-body);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--ink-dark);
+      margin: 0;
+    }
+
+    .diff-copy-body {
+      font-size: var(--text-body);
+      color: var(--ink-dark-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .diff-copy-meta {
+      font-size: var(--text-sm);
+      color: var(--bg-plum-rich);
+      font-weight: 600;
+      margin: 0;
+      padding-top: 0.5rem;
+    }
+
+    /* =====================================================================
+       SECTION 3: GALERÍA VISUAL FEMENINA (6 fotos editoriales en ritmo amplio)
+       ===================================================================== */
+    .gallery-section {
+      background-color: var(--bg-blush-soft);
+      color: var(--ink-dark);
+      padding: clamp(4.5rem, 8vw, 7rem) var(--container-pad);
+      border-top: 1px solid var(--hairline-light);
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .gallery-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem;
+      margin-bottom: clamp(2rem, 3.5vw, 3rem);
+    }
+
+    .gallery-sub {
+      font-size: var(--text-body);
+      color: var(--ink-dark-muted);
+      margin: 0;
+      max-width: 40ch;
+    }
+
+    .mosaic-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: clamp(240px, 24vw, 340px);
+      gap: clamp(0.85rem, 1.8vw, 1.5rem);
+    }
+
+    .mosaic-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 2px;
+      background-color: var(--bg-petal);
+    }
+
+    .mosaic-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 420ms var(--ease-out);
+    }
+
+    .m-3 img,
+    .m-6 img {
+      object-position: center 22%;
+    }
+
+    .mosaic-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .mosaic-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(59, 23, 32, 0) 60%, rgba(34, 14, 19, 0.24) 100%);
+      pointer-events: none;
+    }
+
+    .m-1 { grid-column: span 5; }
+    .m-2 { grid-column: span 4; }
+    .m-3 { grid-column: span 3; }
+    .m-4 { grid-column: span 4; }
+    .m-5 { grid-column: span 5; }
+    .m-6 { grid-column: span 3; }
+
+    /* =====================================================================
+       FRANJA DE OFERTA ESTRELLA — Pastel Rosa Empolvado + Ciruela
+       ===================================================================== */
+    .offer-band {
+      background-color: var(--rose-bright);
+      color: var(--ink-dark);
+      padding: clamp(3.5rem, 6.5vw, 5.25rem) var(--container-pad);
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) auto;
+      gap: clamp(1.75rem, 4vw, 3.5rem);
+      align-items: center;
+    }
+
+    .offer-heading {
+      font-family: var(--font-display);
+      font-size: var(--text-h2);
+      font-weight: 500;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      margin: 0 0 1rem;
+      max-width: 24ch;
+    }
+
+    .offer-body {
+      font-size: var(--text-body);
+      color: var(--ink-dark);
+      opacity: 0.84;
+      margin: 0;
+      max-width: 52ch;
+    }
+
+    .offer-action {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.65rem;
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      border: 0;
+      background-color: var(--bg-plum-deep);
+      color: var(--ink-light);
+      padding: 1rem 1.75rem;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      border-radius: 2px;
+      letter-spacing: 0.01em;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .btn-dark:hover {
+      background-color: var(--bg-plum);
+      transform: translateY(-1px);
+    }
+
+    .btn-dark svg {
+      width: 15px;
+      height: 15px;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .btn-dark:hover svg {
+      transform: translateX(3px);
+    }
+
+    .offer-note {
+      font-size: var(--text-sm);
+      color: var(--ink-dark-muted);
+      margin: 0;
+    }
+
+    /* =====================================================================
+       SECTION 4: SERVICIOS — Velvet Plum + Dusty Rose Pastel Menu
+       ===================================================================== */
+    .services {
+      background-color: var(--bg-plum-deep);
+      color: var(--ink-light);
+      padding: clamp(4.5rem, 8vw, 7.5rem) var(--container-pad);
+    }
+
+    .services-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+    }
+
+    .segmented-tabs-dark {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      border: 1px solid var(--hairline-dark);
+      background-color: rgba(59, 23, 32, 0.55);
+      border-radius: 2px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+
+    .segmented-tabs-dark button {
+      border: 0;
+      border-right: 1px solid var(--hairline-dark);
+      background: transparent;
+      padding: 0.7rem 1.25rem;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-light-muted);
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .segmented-tabs-dark button:last-child {
+      border-right: 0;
+    }
+
+    .segmented-tabs-dark button[aria-selected="true"] {
+      background-color: var(--rose-pastel);
+      color: var(--ink-dark);
+      font-weight: 600;
+    }
+
+    .segmented-tabs-dark button:hover:not([aria-selected="true"]) {
+      color: var(--ink-light);
+    }
+
+    .services-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: stretch;
+    }
+
+    .service-visual-box {
+      position: relative;
+      min-height: 440px;
+      aspect-ratio: 16 / 10;
+      max-height: 520px;
+      background-color: var(--bg-plum);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .service-visual-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 50%;
+    }
+
+    .service-visual-box::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(150deg, rgba(100, 36, 49, 0.22) 0%, rgba(34, 14, 19, 0.05) 55%, rgba(34, 14, 19, 0.28) 100%);
+      pointer-events: none;
+    }
+
+    .service-menu {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .service-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .service-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.05rem 0;
+      border-bottom: 1px solid var(--hairline-dark);
+      transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .service-item:hover {
+      border-bottom-color: var(--rose-pastel);
+      transform: translateX(4px);
+    }
+
+    .service-name {
+      font-size: var(--text-body);
+      font-weight: 500;
+      color: var(--ink-light);
+    }
+
+    .service-detail {
+      font-size: var(--text-sm);
+      color: var(--rose-pastel);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .service-footnote {
+      font-size: var(--text-sm);
+      color: var(--ink-light-muted);
+      margin: 0;
+      max-width: 42ch;
+    }
+
+    /* =====================================================================
+       SECTION 5: UBICACIÓN REAL EN GOOGLE MAPS
+       ===================================================================== */
+    .visit {
+      background-color: var(--bg-blush-light);
+      color: var(--ink-dark);
+      padding: clamp(4.5rem, 8vw, 7.5rem) var(--container-pad);
+    }
+
+    .visit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4.5vw, 4.5rem);
+      align-items: start;
+      margin-top: clamp(2rem, 3.5vw, 3rem);
+    }
+
+    .map-stage {
+      position: relative;
+      background-color: var(--bg-blush-soft);
+      border: 1px solid var(--hairline-light);
+      border-radius: 2px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+    }
+
+    .map-stage iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .visit-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.65rem;
+    }
+
+    .info-block {
+      border-top: 1px solid var(--hairline-light);
+      padding-top: 1rem;
+    }
+
+    .info-title {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--bg-plum-rich);
+      margin: 0 0 0.45rem 0;
+    }
+
+    .info-text {
+      font-size: var(--text-body);
+      color: var(--ink-dark);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .info-sub {
+      font-size: var(--text-sm);
+      color: var(--ink-dark-muted);
+      margin: 0.35rem 0 0 0;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: var(--text-sm);
+      color: var(--ink-dark);
+    }
+
+    .social-row a {
+      border-bottom: 1px solid var(--hairline-light);
+      padding-bottom: 0.2rem;
+      transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .social-row a:hover {
+      color: var(--bg-plum-rich);
+      border-bottom-color: var(--bg-plum-rich);
+    }
+
+    /* =====================================================================
+       FOOTER WITH TRANSPARENT SVG LOGO
+       ===================================================================== */
+    .site-footer {
+      background-color: var(--bg-plum-deep);
+      color: var(--ink-light);
+      border-top: 1px solid var(--hairline-dark);
+      padding: 2.25rem var(--container-pad);
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      font-size: var(--text-sm);
+      color: var(--ink-light-muted);
+    }
+
+    .footer-logo {
+      width: 78px;
+      color: var(--rose-pastel);
+      opacity: 0.94;
+    }
+
+    /* =====================================================================
+       BOOKING DRAWER MODAL
+       ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: rgba(34, 14, 19, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: flex-end;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 220ms var(--ease-out), visibility 220ms var(--ease-out);
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-drawer {
+      width: 100%;
+      max-width: 460px;
+      height: 100%;
+      background-color: var(--bg-blush-light);
+      color: var(--ink-dark);
+      padding: clamp(1.5rem, 3.5vw, 2.5rem);
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      transform: translateX(32px);
+      transition: transform 260ms var(--ease-out);
+    }
+
+    .modal-backdrop.is-open .modal-drawer {
+      transform: translateX(0);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid var(--hairline-light);
+      padding-bottom: 1rem;
+    }
+
+    .modal-heading {
+      font-family: var(--font-display);
+      font-size: var(--text-h2);
+      font-weight: 500;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    .modal-close {
+      border: 1px solid var(--hairline-light);
+      background: transparent;
+      width: 38px;
+      height: 38px;
+      border-radius: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-dark);
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .modal-close:hover {
+      background-color: var(--bg-plum);
+      color: var(--ink-light);
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .field label {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-dark);
+    }
+
+    .field input,
+    .field select {
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      color: var(--ink-dark);
+      background-color: #ffffff;
+      border: 1px solid var(--hairline-light);
+      border-radius: 2px;
+      padding: 0.72rem 0.85rem;
+      width: 100%;
+      transition: border-color 180ms var(--ease-out);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--bg-plum-rich);
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    .booking-submit {
+      margin-top: 0.5rem;
+      width: 100%;
+      justify-content: center;
+      background-color: var(--bg-plum);
+      color: var(--ink-light);
+    }
+
+    .booking-submit:hover,
+    .booking-submit:focus-visible {
+      background-color: var(--bg-plum-rich);
+      color: var(--ink-light);
+    }
+
+    .booking-confirmation {
+      display: none;
+      padding: 1.25rem;
+      background-color: var(--bg-blush-soft);
+      border-left: 3px solid var(--bg-plum-rich);
+      font-size: var(--text-body);
+      color: var(--ink-dark);
+      line-height: 1.5;
+    }
+
+    .booking-confirmation.is-visible {
+      display: block;
+    }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS
+       ===================================================================== */
+    @media (max-width: 960px) {
+      .header-nav {
+        display: none;
+      }
+
+      .tall-hero {
+        height: 300vh;
+      }
+
+      .tall-hero-sticky {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr auto;
+      }
+
+      .hero-svg-logo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        justify-self: end;
+        width: 106px;
+        margin-top: 4.8rem;
+      }
+
+      .hero-quadrant {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+        max-width: 100%;
+        padding-bottom: 2.5rem;
+      }
+
+      .hero-rail {
+        right: 0.85rem;
+        bottom: auto;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .stage-75-25,
+      .offer-grid,
+      .services-stage,
+      .visit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mosaic-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 220px;
+      }
+
+      .m-1, .m-2, .m-3, .m-4, .m-5, .m-6 {
+        grid-column: span 1;
+      }
+
+      .diff-canvas-frame {
+        aspect-ratio: 4 / 3;
+      }
+
+      .service-visual-box {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+        max-height: 300px;
+      }
+
+      .diff-header,
+      .services-top,
+      .stage-75-25 > *,
+      .services-stage > *,
+      .visit-grid > * {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .segmented-tabs,
+      .segmented-tabs-dark {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+      }
+
+      .segmented-tabs button,
+      .segmented-tabs-dark button {
+        flex: 1 1 auto;
+        padding: 0.65rem 0.85rem;
+      }
+
+      .map-stage {
+        aspect-ratio: 4 / 3;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .tall-hero { height: 320vh; }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="#inicio" class="brand-lockup" aria-label="D'Pelos Salón y Spa Miraflores">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 600" fill="none" aria-hidden="true"><g transform="translate(0.000000,600.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M3165 5594 c-100 -8 -188 -25 -257 -49 -39 -14 -121 -31 -182 -39
+-120 -16 -146 -23 -216 -61 -25 -13 -76 -29 -113 -35 -51 -9 -77 -20 -107 -45
+-22 -18 -67 -42 -101 -54 -34 -11 -77 -32 -95 -46 -19 -15 -60 -35 -91 -46
+-35 -12 -74 -35 -98 -58 -22 -21 -56 -47 -75 -56 -19 -10 -57 -36 -83 -59
+-289 -246 -501 -463 -552 -566 -9 -19 -30 -48 -46 -65 -15 -16 -40 -57 -54
+-90 -15 -33 -42 -76 -60 -96 -18 -20 -40 -61 -50 -90 -10 -30 -33 -79 -51
+-109 -18 -30 -36 -68 -40 -85 -3 -16 -24 -66 -45 -111 -22 -46 -45 -116 -54
+-160 -17 -93 -45 -208 -75 -319 -44 -159 -26 -846 26 -984 29 -78 41 -125 55
+-229 7 -50 20 -94 38 -127 16 -27 36 -77 45 -110 10 -33 31 -81 47 -106 16
+-26 41 -75 54 -110 14 -35 36 -74 49 -88 14 -15 38 -55 54 -91 16 -36 39 -74
+51 -84 12 -11 31 -36 43 -55 46 -77 148 -205 225 -281 128 -127 231 -217 317
+-277 21 -16 56 -45 78 -65 21 -21 58 -48 81 -59 23 -12 59 -35 80 -51 21 -17
+61 -39 89 -50 29 -11 66 -32 84 -47 18 -16 54 -37 80 -46 27 -10 72 -33 99
+-51 37 -24 69 -35 125 -43 53 -8 103 -25 170 -57 90 -44 100 -47 190 -50 52
+-1 124 -7 160 -13 36 -6 95 -11 133 -11 50 0 84 -7 130 -26 82 -35 180 -36
+252 -4 36 15 83 24 165 31 347 26 410 36 470 76 20 12 78 32 129 43 53 11 115
+32 144 49 29 16 77 36 107 44 37 11 67 28 90 52 19 19 59 44 89 56 30 11 72
+36 93 55 21 18 58 43 83 55 25 12 51 29 58 39 11 15 66 56 164 121 13 9 52 44
+86 77 34 34 98 94 142 134 44 40 94 93 110 118 17 25 60 83 97 129 37 46 81
+111 99 145 18 34 47 82 65 108 18 27 38 65 44 85 7 21 28 58 47 83 18 24 40
+69 49 100 20 73 31 98 60 141 19 28 28 61 39 142 10 73 23 128 44 175 41 94
+48 135 62 362 14 223 14 222 -1 470 -14 237 -35 381 -66 443 -14 26 -31 86
+-40 134 -9 55 -25 105 -44 137 -15 28 -36 80 -45 116 -9 38 -31 88 -54 120
+-20 30 -45 77 -55 103 -10 26 -28 60 -41 75 -12 15 -34 51 -48 79 -14 29 -39
+65 -57 80 -18 15 -41 47 -52 72 -10 24 -34 61 -53 82 -19 21 -41 50 -49 66 -9
+15 -50 60 -91 98 -41 39 -108 102 -149 141 -68 65 -125 112 -282 229 -29 22
+-68 52 -86 66 -18 14 -52 33 -75 42 -24 9 -61 30 -84 46 -22 17 -64 37 -93 45
+-29 9 -79 34 -112 56 -44 29 -78 43 -125 51 -37 7 -90 26 -127 46 -50 28 -79
+36 -155 44 -50 6 -124 21 -164 35 -39 13 -82 24 -95 24 -13 0 -55 7 -93 16
+-69 15 -397 27 -510 18z m522 -143 c22 -6 66 -15 99 -20 210 -31 302 -53 379
+-91 44 -22 106 -46 137 -55 31 -8 69 -26 85 -39 38 -32 59 -41 121 -56 33 -7
+69 -25 94 -47 23 -19 62 -45 88 -58 165 -83 585 -459 700 -625 13 -19 36 -50
+52 -68 15 -18 34 -48 42 -66 8 -19 30 -51 49 -72 19 -22 42 -61 51 -89 15 -47
+26 -67 70 -129 10 -15 27 -56 37 -92 10 -36 27 -80 39 -97 36 -57 50 -95 60
+-165 5 -38 25 -121 44 -183 45 -148 53 -198 67 -387 19 -273 -4 -560 -60 -745
+-29 -94 -45 -176 -56 -280 -5 -48 -13 -65 -45 -102 -25 -29 -40 -58 -45 -87
+-10 -58 -28 -100 -63 -145 -16 -21 -38 -61 -50 -90 -11 -29 -49 -89 -84 -134
+-35 -44 -79 -107 -98 -139 -19 -31 -51 -77 -70 -100 -49 -60 -269 -280 -280
+-280 -5 0 -29 -20 -52 -44 -41 -42 -94 -83 -183 -142 -22 -15 -58 -44 -81 -64
+-22 -21 -58 -43 -80 -50 -21 -7 -55 -24 -74 -39 -51 -40 -56 -42 -123 -57 -36
+-9 -77 -27 -97 -43 -52 -41 -72 -50 -152 -65 -41 -8 -91 -24 -112 -37 -55 -32
+-179 -58 -338 -70 -91 -6 -164 -18 -219 -34 -118 -36 -266 -35 -367 0 -56 19
+-106 27 -220 35 -161 10 -247 27 -320 64 -26 13 -74 29 -107 36 -76 16 -129
+36 -180 70 -22 15 -62 35 -89 46 -28 10 -70 32 -95 49 -25 17 -67 39 -92 48
+-25 10 -64 32 -85 51 -21 18 -57 42 -80 54 -22 11 -47 28 -55 38 -8 9 -36 34
+-64 54 -84 62 -179 145 -250 219 -16 17 -47 49 -68 70 -21 22 -51 60 -67 85
+-16 25 -34 46 -39 46 -6 0 -28 26 -50 58 -21 32 -46 64 -56 72 -9 7 -28 37
+-42 64 -14 28 -38 66 -54 83 -15 18 -37 63 -49 102 -11 38 -27 74 -36 82 -25
+20 -61 91 -69 133 -3 22 -20 65 -35 97 -16 31 -41 108 -55 170 -14 63 -37 148
+-50 189 -68 206 -77 867 -15 1028 11 30 34 115 51 190 20 88 41 155 59 187 16
+28 36 80 46 118 10 40 28 82 46 105 40 49 53 77 68 141 8 34 25 67 45 90 18
+20 44 59 58 86 14 28 62 89 106 138 45 48 81 92 81 97 0 25 424 420 450 420 5
+0 34 22 63 48 34 31 70 53 100 62 28 7 65 29 89 51 28 25 55 40 82 45 48 8 69
+17 116 55 20 16 59 33 89 40 30 6 100 31 155 54 264 112 905 177 1133 116z"/>
+<path d="M3065 5171 c-72 -44 -218 -306 -254 -456 -7 -27 -27 -77 -46 -110
+-19 -34 -36 -83 -40 -114 -9 -63 -45 -110 -133 -167 -214 -140 -290 -185 -372
+-224 -284 -134 -296 -176 -110 -380 105 -116 111 -140 64 -253 -50 -118 -43
+-256 20 -402 45 -105 33 -194 -37 -278 -60 -73 -62 -160 -5 -233 24 -29 158
+-95 246 -120 161 -44 798 -45 962 0 129 35 353 117 412 150 77 43 118 47 118
+13 0 -31 -23 -61 -67 -88 -21 -12 -54 -37 -74 -54 -20 -18 -58 -40 -85 -50
+-27 -10 -88 -35 -136 -57 -79 -35 -106 -42 -266 -62 -174 -22 -222 -35 -222
+-58 0 -28 55 -100 98 -130 134 -91 208 -187 288 -374 65 -154 86 -386 44 -496
+-37 -97 -22 -143 45 -141 104 3 362 247 484 457 13 22 41 70 62 106 110 187
+161 406 163 705 1 247 -4 295 -49 443 -48 155 -67 191 -133 254 -255 243 -499
+518 -540 608 -14 30 -34 67 -44 82 -38 55 -126 265 -146 348 -11 47 -36 144
+-55 215 -46 168 -83 540 -73 729 5 103 4 122 -11 138 -21 23 -70 23 -108 -1z"/>
+<path d="M2221 4941 c-21 -21 -44 -31 -81 -36 -35 -5 -62 -16 -83 -35 -18 -15
+-57 -42 -87 -60 -147 -86 -339 -301 -394 -440 -10 -25 -30 -65 -46 -90 -31
+-50 -37 -67 -80 -256 -17 -75 -30 -160 -30 -198 0 -146 63 -499 111 -618 12
+-29 32 -89 44 -133 12 -44 36 -107 52 -140 17 -33 40 -91 53 -130 12 -38 38
+-98 57 -133 19 -34 43 -88 54 -120 11 -31 30 -73 43 -92 33 -51 231 -455 257
+-525 12 -33 37 -79 55 -103 21 -28 37 -64 44 -100 24 -121 65 -187 112 -180
+46 6 15 275 -45 395 -14 27 -35 80 -47 118 -13 39 -38 97 -56 130 -17 33 -38
+78 -44 100 -7 22 -26 61 -42 87 -16 25 -39 73 -53 105 -13 32 -35 78 -49 103
+-14 25 -35 73 -46 108 -11 35 -34 83 -51 109 -18 25 -40 78 -51 120 -10 42
+-34 112 -53 157 -46 111 -113 360 -130 481 -48 345 0 618 143 828 16 23 41 65
+55 92 29 58 255 288 311 317 19 10 45 35 57 56 12 20 36 46 53 57 17 11 32 28
+34 38 5 27 -33 21 -67 -12z"/>
+<path d="M4650 4845 c0 -23 47 -95 99 -148 25 -27 69 -73 96 -101 28 -29 73
+-84 100 -121 28 -38 66 -87 86 -109 20 -23 44 -57 54 -76 10 -19 31 -51 46
+-70 28 -35 71 -107 138 -230 19 -36 49 -84 67 -106 20 -27 39 -72 53 -125 12
+-46 36 -106 53 -134 18 -30 36 -81 45 -125 9 -41 31 -109 50 -150 19 -41 43
+-113 54 -160 43 -183 99 -176 107 14 4 89 1 107 -26 195 -17 53 -41 141 -53
+196 -11 55 -32 125 -46 155 -14 30 -31 75 -39 100 -7 25 -31 74 -52 110 -22
+36 -45 82 -52 103 -6 21 -26 57 -44 80 -18 24 -45 63 -59 88 -15 24 -40 58
+-58 74 -17 17 -38 44 -46 60 -35 66 -278 333 -356 390 -112 81 -217 125 -217
+90z"/>
+<path d="M3424 4768 c-13 -40 -7 -130 14 -233 11 -55 28 -145 38 -200 13 -77
+26 -117 59 -180 24 -45 48 -101 55 -126 6 -24 26 -69 44 -99 19 -30 44 -75 56
+-100 12 -25 36 -63 52 -85 16 -22 43 -63 61 -92 84 -136 435 -490 561 -566 17
+-11 47 -34 66 -53 19 -18 55 -40 79 -49 24 -8 59 -28 77 -45 19 -17 56 -41 82
+-55 26 -14 62 -35 79 -46 37 -23 73 -18 73 11 0 24 -99 138 -144 165 -19 11
+-57 41 -84 65 -28 25 -77 65 -109 89 -77 59 -433 421 -464 472 -13 22 -39 64
+-58 92 -18 29 -60 98 -92 155 -32 57 -73 124 -90 149 -18 26 -47 81 -65 124
+-18 43 -44 95 -57 116 -14 21 -31 65 -37 98 -25 128 -33 154 -81 260 -71 156
+-71 155 -90 155 -10 0 -21 -10 -25 -22z"/>
+<path d="M3736 4755 c-11 -31 -6 -78 18 -154 13 -42 29 -111 34 -153 7 -58 17
+-89 40 -125 17 -26 40 -80 51 -120 12 -40 32 -85 45 -100 13 -15 35 -50 49
+-78 14 -27 39 -68 57 -90 18 -22 40 -56 50 -75 11 -19 33 -51 50 -70 17 -19
+39 -51 50 -70 44 -85 260 -309 336 -348 21 -11 54 -32 73 -46 39 -29 71 -34
+71 -11 0 26 -90 148 -171 231 -43 45 -79 86 -79 91 0 5 -19 29 -42 53 -23 25
+-50 64 -60 87 -10 23 -29 55 -41 70 -13 15 -34 46 -47 68 -13 22 -36 55 -52
+73 -15 18 -39 54 -52 80 -13 26 -38 64 -54 85 -17 21 -41 68 -53 105 -12 37
+-37 88 -54 114 -18 26 -38 71 -45 100 -14 59 -34 104 -59 131 -9 10 -32 51
+-51 90 -36 73 -53 90 -64 62z"/>
+<path d="M4064 4668 c4 -13 16 -63 27 -113 11 -50 31 -107 45 -128 14 -22 32
+-57 40 -79 8 -22 30 -58 49 -80 20 -21 47 -64 60 -94 14 -31 38 -72 55 -90 16
+-19 38 -51 49 -72 10 -21 60 -84 110 -140 50 -57 91 -107 91 -111 0 -4 16 -25
+37 -47 20 -21 51 -59 70 -83 66 -85 108 -137 153 -187 73 -83 167 -207 218
+-291 27 -43 63 -101 80 -129 18 -29 41 -76 51 -106 10 -29 30 -77 45 -106 43
+-85 106 -271 121 -361 33 -187 15 -459 -39 -581 -19 -41 -41 -100 -51 -130 -9
+-30 -27 -75 -39 -100 -13 -25 -28 -66 -35 -91 -7 -26 -31 -68 -52 -94 -42 -50
+-49 -82 -22 -92 17 -6 30 6 76 74 12 17 61 75 109 127 59 66 92 111 103 144 9
+26 34 83 55 127 82 173 123 547 81 745 -11 52 -21 105 -21 118 0 13 -12 58
+-26 100 -92 276 -183 414 -485 741 -64 69 -134 147 -155 173 -22 26 -106 124
+-189 218 -239 275 -303 355 -361 456 -16 30 -44 69 -61 86 -17 18 -45 61 -62
+95 -38 77 -144 161 -127 101z"/>
+<path d="M1117 3553 c-8 -16 -17 -41 -21 -58 -4 -16 -23 -64 -41 -105 -80
+-179 -94 -661 -25 -910 11 -41 29 -113 40 -160 11 -47 25 -107 31 -135 7 -27
+27 -84 45 -125 18 -41 37 -93 43 -115 6 -22 24 -58 39 -80 16 -22 37 -63 46
+-91 10 -30 31 -64 52 -85 20 -19 49 -60 65 -92 30 -59 109 -129 139 -124 30 5
+-2 117 -60 206 -22 33 -46 84 -55 113 -8 29 -31 75 -50 103 -21 29 -47 86 -62
+135 -14 47 -36 121 -50 165 -47 154 -113 519 -124 690 -12 176 -8 251 22 489
+16 119 18 165 10 182 -14 31 -27 30 -44 -3z"/>
+<path d="M1323 2973 c-48 -41 -54 -94 -38 -316 14 -199 23 -241 69 -348 8 -20
+24 -81 36 -137 19 -97 94 -268 157 -359 11 -15 26 -43 33 -62 8 -19 29 -54 47
+-77 17 -24 44 -62 59 -86 80 -126 264 -283 264 -225 0 27 -52 143 -80 177 -15
+20 -39 59 -54 88 -15 29 -42 73 -61 98 -19 25 -35 50 -35 56 0 6 -20 49 -44
+97 -24 47 -47 97 -51 111 -4 14 -27 66 -51 115 -30 61 -49 117 -59 174 -8 47
+-31 122 -50 168 -28 64 -38 105 -46 181 -18 186 -41 322 -58 343 -16 20 -17
+20 -38 2z"/>
+<path d="M4486 2774 c-18 -17 -20 -59 -6 -119 21 -93 31 -310 21 -455 -20
+-292 -149 -612 -325 -808 -31 -35 -67 -80 -80 -100 -28 -44 -61 -74 -136 -127
+-30 -22 -77 -58 -104 -82 -26 -24 -53 -43 -60 -43 -7 0 -52 -23 -101 -51 -50
+-29 -119 -62 -155 -74 -36 -12 -92 -36 -125 -53 -40 -20 -113 -41 -210 -62
+-186 -39 -361 -88 -376 -106 -47 -57 116 -80 281 -38 30 7 112 20 181 28 102
+12 137 20 186 45 33 16 98 39 144 51 46 12 104 34 129 50 25 16 70 40 100 54
+30 13 91 52 135 85 44 34 102 78 129 99 140 105 306 306 391 472 10 19 31 52
+47 72 16 20 44 81 62 135 19 54 43 123 54 153 40 109 54 382 33 659 -8 104 -8
+104 -73 167 -70 68 -109 81 -142 48z"/>
+<path d="M4920 2420 c-7 -17 -12 -67 -11 -116 2 -200 -39 -529 -74 -592 -15
+-26 -35 -80 -45 -121 -11 -42 -33 -95 -53 -125 -18 -28 -42 -73 -52 -101 -38
+-104 -211 -300 -397 -450 -20 -16 -51 -49 -67 -72 -17 -23 -49 -52 -71 -63
+-50 -26 -51 -53 -3 -58 22 -2 43 5 71 25 22 16 58 35 81 43 23 7 58 28 79 45
+20 17 62 48 92 67 60 38 250 219 250 237 0 7 19 33 43 59 46 50 112 167 196
+349 45 96 53 125 62 205 5 51 16 126 25 167 49 223 -61 659 -126 501z"/>
+<path d="M3108 1593 c-24 -56 -247 -293 -287 -307 -47 -16 -66 -38 -45 -53 30
+-22 65 -14 174 40 85 42 111 60 135 94 17 24 45 64 64 90 44 61 58 113 41 153
+-20 49 -56 41 -82 -17z"/>
+</g></svg>
+      <span class="brand-wordmark">D'<span>Pelos</span></span>
+    </a>
+
+    <nav class="header-nav" aria-label="Navegación principal">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#galeria">Galería</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#visitanos">Ubicación</a>
+    </nav>
+
+    <button type="button" class="nav-cta" id="headerBookBtn">Reservar cita</button>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         TALL DOWNWARD-SCROLLING HERO (360vh)
+         ================================================================= -->
+    <section class="tall-hero" id="inicio" aria-label="Portada D'Pelos Miraflores">
+      <div class="tall-hero-sticky">
+        <div class="hero-bg-stack" aria-hidden="true">
+          <div class="hero-bg-layer is-active" data-slide="0">
+            <video data-video="vid_lavadero" autoplay muted loop playsinline preload="auto" poster="./assets/img/poster_01_lavadero.jpg">
+              <source src="./assets/video/01_lavadero.webm" type="video/webm" />
+              <source src="./assets/video/01_lavadero.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="hero-bg-layer" data-slide="1">
+            <video data-video="vid_cabello" autoplay muted loop playsinline preload="metadata" poster="./assets/img/poster_02_cabello.jpg">
+              <source src="./assets/video/02_cabello.webm" type="video/webm" />
+              <source src="./assets/video/02_cabello.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="hero-bg-layer" data-slide="2">
+            <video data-video="vid_facial" autoplay muted loop playsinline preload="metadata" poster="./assets/img/poster_03_facial.jpg">
+              <source src="./assets/video/03_facial.webm" type="video/webm" />
+              <source src="./assets/video/03_facial.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="hero-bg-layer" data-slide="3">
+            <video data-video="vid_fachada" autoplay muted loop playsinline preload="metadata" poster="./assets/img/poster_04_fachada.jpg">
+              <source src="./assets/video/04_fachada.webm" type="video/webm" />
+              <source src="./assets/video/04_fachada.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+
+        <div class="hero-color-grade" aria-hidden="true"></div>
+
+        <!-- Transparent vectorized SVG logo -->
+        <div class="hero-svg-logo" id="heroLogo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 755" fill="none" role="img" aria-label="D'Pelos Salón y Spa">
+  <g transform="translate(0.000000,600.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M3165 5594 c-100 -8 -188 -25 -257 -49 -39 -14 -121 -31 -182 -39
+-120 -16 -146 -23 -216 -61 -25 -13 -76 -29 -113 -35 -51 -9 -77 -20 -107 -45
+-22 -18 -67 -42 -101 -54 -34 -11 -77 -32 -95 -46 -19 -15 -60 -35 -91 -46
+-35 -12 -74 -35 -98 -58 -22 -21 -56 -47 -75 -56 -19 -10 -57 -36 -83 -59
+-289 -246 -501 -463 -552 -566 -9 -19 -30 -48 -46 -65 -15 -16 -40 -57 -54
+-90 -15 -33 -42 -76 -60 -96 -18 -20 -40 -61 -50 -90 -10 -30 -33 -79 -51
+-109 -18 -30 -36 -68 -40 -85 -3 -16 -24 -66 -45 -111 -22 -46 -45 -116 -54
+-160 -17 -93 -45 -208 -75 -319 -44 -159 -26 -846 26 -984 29 -78 41 -125 55
+-229 7 -50 20 -94 38 -127 16 -27 36 -77 45 -110 10 -33 31 -81 47 -106 16
+-26 41 -75 54 -110 14 -35 36 -74 49 -88 14 -15 38 -55 54 -91 16 -36 39 -74
+51 -84 12 -11 31 -36 43 -55 46 -77 148 -205 225 -281 128 -127 231 -217 317
+-277 21 -16 56 -45 78 -65 21 -21 58 -48 81 -59 23 -12 59 -35 80 -51 21 -17
+61 -39 89 -50 29 -11 66 -32 84 -47 18 -16 54 -37 80 -46 27 -10 72 -33 99
+-51 37 -24 69 -35 125 -43 53 -8 103 -25 170 -57 90 -44 100 -47 190 -50 52
+-1 124 -7 160 -13 36 -6 95 -11 133 -11 50 0 84 -7 130 -26 82 -35 180 -36
+252 -4 36 15 83 24 165 31 347 26 410 36 470 76 20 12 78 32 129 43 53 11 115
+32 144 49 29 16 77 36 107 44 37 11 67 28 90 52 19 19 59 44 89 56 30 11 72
+36 93 55 21 18 58 43 83 55 25 12 51 29 58 39 11 15 66 56 164 121 13 9 52 44
+86 77 34 34 98 94 142 134 44 40 94 93 110 118 17 25 60 83 97 129 37 46 81
+111 99 145 18 34 47 82 65 108 18 27 38 65 44 85 7 21 28 58 47 83 18 24 40
+69 49 100 20 73 31 98 60 141 19 28 28 61 39 142 10 73 23 128 44 175 41 94
+48 135 62 362 14 223 14 222 -1 470 -14 237 -35 381 -66 443 -14 26 -31 86
+-40 134 -9 55 -25 105 -44 137 -15 28 -36 80 -45 116 -9 38 -31 88 -54 120
+-20 30 -45 77 -55 103 -10 26 -28 60 -41 75 -12 15 -34 51 -48 79 -14 29 -39
+65 -57 80 -18 15 -41 47 -52 72 -10 24 -34 61 -53 82 -19 21 -41 50 -49 66 -9
+15 -50 60 -91 98 -41 39 -108 102 -149 141 -68 65 -125 112 -282 229 -29 22
+-68 52 -86 66 -18 14 -52 33 -75 42 -24 9 -61 30 -84 46 -22 17 -64 37 -93 45
+-29 9 -79 34 -112 56 -44 29 -78 43 -125 51 -37 7 -90 26 -127 46 -50 28 -79
+36 -155 44 -50 6 -124 21 -164 35 -39 13 -82 24 -95 24 -13 0 -55 7 -93 16
+-69 15 -397 27 -510 18z m522 -143 c22 -6 66 -15 99 -20 210 -31 302 -53 379
+-91 44 -22 106 -46 137 -55 31 -8 69 -26 85 -39 38 -32 59 -41 121 -56 33 -7
+69 -25 94 -47 23 -19 62 -45 88 -58 165 -83 585 -459 700 -625 13 -19 36 -50
+52 -68 15 -18 34 -48 42 -66 8 -19 30 -51 49 -72 19 -22 42 -61 51 -89 15 -47
+26 -67 70 -129 10 -15 27 -56 37 -92 10 -36 27 -80 39 -97 36 -57 50 -95 60
+-165 5 -38 25 -121 44 -183 45 -148 53 -198 67 -387 19 -273 -4 -560 -60 -745
+-29 -94 -45 -176 -56 -280 -5 -48 -13 -65 -45 -102 -25 -29 -40 -58 -45 -87
+-10 -58 -28 -100 -63 -145 -16 -21 -38 -61 -50 -90 -11 -29 -49 -89 -84 -134
+-35 -44 -79 -107 -98 -139 -19 -31 -51 -77 -70 -100 -49 -60 -269 -280 -280
+-280 -5 0 -29 -20 -52 -44 -41 -42 -94 -83 -183 -142 -22 -15 -58 -44 -81 -64
+-22 -21 -58 -43 -80 -50 -21 -7 -55 -24 -74 -39 -51 -40 -56 -42 -123 -57 -36
+-9 -77 -27 -97 -43 -52 -41 -72 -50 -152 -65 -41 -8 -91 -24 -112 -37 -55 -32
+-179 -58 -338 -70 -91 -6 -164 -18 -219 -34 -118 -36 -266 -35 -367 0 -56 19
+-106 27 -220 35 -161 10 -247 27 -320 64 -26 13 -74 29 -107 36 -76 16 -129
+36 -180 70 -22 15 -62 35 -89 46 -28 10 -70 32 -95 49 -25 17 -67 39 -92 48
+-25 10 -64 32 -85 51 -21 18 -57 42 -80 54 -22 11 -47 28 -55 38 -8 9 -36 34
+-64 54 -84 62 -179 145 -250 219 -16 17 -47 49 -68 70 -21 22 -51 60 -67 85
+-16 25 -34 46 -39 46 -6 0 -28 26 -50 58 -21 32 -46 64 -56 72 -9 7 -28 37
+-42 64 -14 28 -38 66 -54 83 -15 18 -37 63 -49 102 -11 38 -27 74 -36 82 -25
+20 -61 91 -69 133 -3 22 -20 65 -35 97 -16 31 -41 108 -55 170 -14 63 -37 148
+-50 189 -68 206 -77 867 -15 1028 11 30 34 115 51 190 20 88 41 155 59 187 16
+28 36 80 46 118 10 40 28 82 46 105 40 49 53 77 68 141 8 34 25 67 45 90 18
+20 44 59 58 86 14 28 62 89 106 138 45 48 81 92 81 97 0 25 424 420 450 420 5
+0 34 22 63 48 34 31 70 53 100 62 28 7 65 29 89 51 28 25 55 40 82 45 48 8 69
+17 116 55 20 16 59 33 89 40 30 6 100 31 155 54 264 112 905 177 1133 116z"/>
+<path d="M3065 5171 c-72 -44 -218 -306 -254 -456 -7 -27 -27 -77 -46 -110
+-19 -34 -36 -83 -40 -114 -9 -63 -45 -110 -133 -167 -214 -140 -290 -185 -372
+-224 -284 -134 -296 -176 -110 -380 105 -116 111 -140 64 -253 -50 -118 -43
+-256 20 -402 45 -105 33 -194 -37 -278 -60 -73 -62 -160 -5 -233 24 -29 158
+-95 246 -120 161 -44 798 -45 962 0 129 35 353 117 412 150 77 43 118 47 118
+13 0 -31 -23 -61 -67 -88 -21 -12 -54 -37 -74 -54 -20 -18 -58 -40 -85 -50
+-27 -10 -88 -35 -136 -57 -79 -35 -106 -42 -266 -62 -174 -22 -222 -35 -222
+-58 0 -28 55 -100 98 -130 134 -91 208 -187 288 -374 65 -154 86 -386 44 -496
+-37 -97 -22 -143 45 -141 104 3 362 247 484 457 13 22 41 70 62 106 110 187
+161 406 163 705 1 247 -4 295 -49 443 -48 155 -67 191 -133 254 -255 243 -499
+518 -540 608 -14 30 -34 67 -44 82 -38 55 -126 265 -146 348 -11 47 -36 144
+-55 215 -46 168 -83 540 -73 729 5 103 4 122 -11 138 -21 23 -70 23 -108 -1z"/>
+<path d="M2221 4941 c-21 -21 -44 -31 -81 -36 -35 -5 -62 -16 -83 -35 -18 -15
+-57 -42 -87 -60 -147 -86 -339 -301 -394 -440 -10 -25 -30 -65 -46 -90 -31
+-50 -37 -67 -80 -256 -17 -75 -30 -160 -30 -198 0 -146 63 -499 111 -618 12
+-29 32 -89 44 -133 12 -44 36 -107 52 -140 17 -33 40 -91 53 -130 12 -38 38
+-98 57 -133 19 -34 43 -88 54 -120 11 -31 30 -73 43 -92 33 -51 231 -455 257
+-525 12 -33 37 -79 55 -103 21 -28 37 -64 44 -100 24 -121 65 -187 112 -180
+46 6 15 275 -45 395 -14 27 -35 80 -47 118 -13 39 -38 97 -56 130 -17 33 -38
+78 -44 100 -7 22 -26 61 -42 87 -16 25 -39 73 -53 105 -13 32 -35 78 -49 103
+-14 25 -35 73 -46 108 -11 35 -34 83 -51 109 -18 25 -40 78 -51 120 -10 42
+-34 112 -53 157 -46 111 -113 360 -130 481 -48 345 0 618 143 828 16 23 41 65
+55 92 29 58 255 288 311 317 19 10 45 35 57 56 12 20 36 46 53 57 17 11 32 28
+34 38 5 27 -33 21 -67 -12z"/>
+<path d="M4650 4845 c0 -23 47 -95 99 -148 25 -27 69 -73 96 -101 28 -29 73
+-84 100 -121 28 -38 66 -87 86 -109 20 -23 44 -57 54 -76 10 -19 31 -51 46
+-70 28 -35 71 -107 138 -230 19 -36 49 -84 67 -106 20 -27 39 -72 53 -125 12
+-46 36 -106 53 -134 18 -30 36 -81 45 -125 9 -41 31 -109 50 -150 19 -41 43
+-113 54 -160 43 -183 99 -176 107 14 4 89 1 107 -26 195 -17 53 -41 141 -53
+196 -11 55 -32 125 -46 155 -14 30 -31 75 -39 100 -7 25 -31 74 -52 110 -22
+36 -45 82 -52 103 -6 21 -26 57 -44 80 -18 24 -45 63 -59 88 -15 24 -40 58
+-58 74 -17 17 -38 44 -46 60 -35 66 -278 333 -356 390 -112 81 -217 125 -217
+90z"/>
+<path d="M3424 4768 c-13 -40 -7 -130 14 -233 11 -55 28 -145 38 -200 13 -77
+26 -117 59 -180 24 -45 48 -101 55 -126 6 -24 26 -69 44 -99 19 -30 44 -75 56
+-100 12 -25 36 -63 52 -85 16 -22 43 -63 61 -92 84 -136 435 -490 561 -566 17
+-11 47 -34 66 -53 19 -18 55 -40 79 -49 24 -8 59 -28 77 -45 19 -17 56 -41 82
+-55 26 -14 62 -35 79 -46 37 -23 73 -18 73 11 0 24 -99 138 -144 165 -19 11
+-57 41 -84 65 -28 25 -77 65 -109 89 -77 59 -433 421 -464 472 -13 22 -39 64
+-58 92 -18 29 -60 98 -92 155 -32 57 -73 124 -90 149 -18 26 -47 81 -65 124
+-18 43 -44 95 -57 116 -14 21 -31 65 -37 98 -25 128 -33 154 -81 260 -71 156
+-71 155 -90 155 -10 0 -21 -10 -25 -22z"/>
+<path d="M3736 4755 c-11 -31 -6 -78 18 -154 13 -42 29 -111 34 -153 7 -58 17
+-89 40 -125 17 -26 40 -80 51 -120 12 -40 32 -85 45 -100 13 -15 35 -50 49
+-78 14 -27 39 -68 57 -90 18 -22 40 -56 50 -75 11 -19 33 -51 50 -70 17 -19
+39 -51 50 -70 44 -85 260 -309 336 -348 21 -11 54 -32 73 -46 39 -29 71 -34
+71 -11 0 26 -90 148 -171 231 -43 45 -79 86 -79 91 0 5 -19 29 -42 53 -23 25
+-50 64 -60 87 -10 23 -29 55 -41 70 -13 15 -34 46 -47 68 -13 22 -36 55 -52
+73 -15 18 -39 54 -52 80 -13 26 -38 64 -54 85 -17 21 -41 68 -53 105 -12 37
+-37 88 -54 114 -18 26 -38 71 -45 100 -14 59 -34 104 -59 131 -9 10 -32 51
+-51 90 -36 73 -53 90 -64 62z"/>
+<path d="M4064 4668 c4 -13 16 -63 27 -113 11 -50 31 -107 45 -128 14 -22 32
+-57 40 -79 8 -22 30 -58 49 -80 20 -21 47 -64 60 -94 14 -31 38 -72 55 -90 16
+-19 38 -51 49 -72 10 -21 60 -84 110 -140 50 -57 91 -107 91 -111 0 -4 16 -25
+37 -47 20 -21 51 -59 70 -83 66 -85 108 -137 153 -187 73 -83 167 -207 218
+-291 27 -43 63 -101 80 -129 18 -29 41 -76 51 -106 10 -29 30 -77 45 -106 43
+-85 106 -271 121 -361 33 -187 15 -459 -39 -581 -19 -41 -41 -100 -51 -130 -9
+-30 -27 -75 -39 -100 -13 -25 -28 -66 -35 -91 -7 -26 -31 -68 -52 -94 -42 -50
+-49 -82 -22 -92 17 -6 30 6 76 74 12 17 61 75 109 127 59 66 92 111 103 144 9
+26 34 83 55 127 82 173 123 547 81 745 -11 52 -21 105 -21 118 0 13 -12 58
+-26 100 -92 276 -183 414 -485 741 -64 69 -134 147 -155 173 -22 26 -106 124
+-189 218 -239 275 -303 355 -361 456 -16 30 -44 69 -61 86 -17 18 -45 61 -62
+95 -38 77 -144 161 -127 101z"/>
+<path d="M1117 3553 c-8 -16 -17 -41 -21 -58 -4 -16 -23 -64 -41 -105 -80
+-179 -94 -661 -25 -910 11 -41 29 -113 40 -160 11 -47 25 -107 31 -135 7 -27
+27 -84 45 -125 18 -41 37 -93 43 -115 6 -22 24 -58 39 -80 16 -22 37 -63 46
+-91 10 -30 31 -64 52 -85 20 -19 49 -60 65 -92 30 -59 109 -129 139 -124 30 5
+-2 117 -60 206 -22 33 -46 84 -55 113 -8 29 -31 75 -50 103 -21 29 -47 86 -62
+135 -14 47 -36 121 -50 165 -47 154 -113 519 -124 690 -12 176 -8 251 22 489
+16 119 18 165 10 182 -14 31 -27 30 -44 -3z"/>
+<path d="M1323 2973 c-48 -41 -54 -94 -38 -316 14 -199 23 -241 69 -348 8 -20
+24 -81 36 -137 19 -97 94 -268 157 -359 11 -15 26 -43 33 -62 8 -19 29 -54 47
+-77 17 -24 44 -62 59 -86 80 -126 264 -283 264 -225 0 27 -52 143 -80 177 -15
+20 -39 59 -54 88 -15 29 -42 73 -61 98 -19 25 -35 50 -35 56 0 6 -20 49 -44
+97 -24 47 -47 97 -51 111 -4 14 -27 66 -51 115 -30 61 -49 117 -59 174 -8 47
+-31 122 -50 168 -28 64 -38 105 -46 181 -18 186 -41 322 -58 343 -16 20 -17
+20 -38 2z"/>
+<path d="M4486 2774 c-18 -17 -20 -59 -6 -119 21 -93 31 -310 21 -455 -20
+-292 -149 -612 -325 -808 -31 -35 -67 -80 -80 -100 -28 -44 -61 -74 -136 -127
+-30 -22 -77 -58 -104 -82 -26 -24 -53 -43 -60 -43 -7 0 -52 -23 -101 -51 -50
+-29 -119 -62 -155 -74 -36 -12 -92 -36 -125 -53 -40 -20 -113 -41 -210 -62
+-186 -39 -361 -88 -376 -106 -47 -57 116 -80 281 -38 30 7 112 20 181 28 102
+12 137 20 186 45 33 16 98 39 144 51 46 12 104 34 129 50 25 16 70 40 100 54
+30 13 91 52 135 85 44 34 102 78 129 99 140 105 306 306 391 472 10 19 31 52
+47 72 16 20 44 81 62 135 19 54 43 123 54 153 40 109 54 382 33 659 -8 104 -8
+104 -73 167 -70 68 -109 81 -142 48z"/>
+<path d="M4920 2420 c-7 -17 -12 -67 -11 -116 2 -200 -39 -529 -74 -592 -15
+-26 -35 -80 -45 -121 -11 -42 -33 -95 -53 -125 -18 -28 -42 -73 -52 -101 -38
+-104 -211 -300 -397 -450 -20 -16 -51 -49 -67 -72 -17 -23 -49 -52 -71 -63
+-50 -26 -51 -53 -3 -58 22 -2 43 5 71 25 22 16 58 35 81 43 23 7 58 28 79 45
+20 17 62 48 92 67 60 38 250 219 250 237 0 7 19 33 43 59 46 50 112 167 196
+349 45 96 53 125 62 205 5 51 16 126 25 167 49 223 -61 659 -126 501z"/>
+<path d="M3108 1593 c-24 -56 -247 -293 -287 -307 -47 -16 -66 -38 -45 -53 30
+-22 65 -14 174 40 85 42 111 60 135 94 17 24 45 64 64 90 44 61 58 113 41 153
+-20 49 -56 41 -82 -17z"/>
+</g>
+  <text x="330.0" y="712.0" text-anchor="middle" fill="currentColor" font-family="'Helvetica Neue', 'Futura', 'Montserrat', Arial, sans-serif" font-size="88" font-weight="500" letter-spacing="18">D&#39;PELOS</text>
+</svg>
+        </div>
+
+        <!-- Copy strictly locked to bottom-left 1/4 quadrant -->
+        <div class="hero-quadrant">
+          <h1 class="hero-title" id="heroTitle">Cierra los ojos. Sal robando miradas.</h1>
+          <p class="hero-copy" id="heroCopy">Del placer de un lavado sin apuros a un peinado irresistible en Miraflores, con fórmulas L'Oréal Professionnel y Redken.</p>
+          <button type="button" class="btn-primary" id="heroBookBtn">
+            <span id="heroCtaText">Reservar mi ritual</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3 8h10M9.5 4.5L13 8l-3.5 3.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="hero-rail" aria-label="Escenas de experiencia">
+          <button type="button" data-jump="0" aria-current="true" aria-label="El deseo y el peinado"></button>
+          <button type="button" data-jump="1" aria-current="false" aria-label="El placer del lavado"></button>
+          <button type="button" data-jump="2" aria-current="false" aria-label="Movimiento y cero frizz"></button>
+          <button type="button" data-jump="3" aria-current="false" aria-label="Tu pausa los 7 días"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 2: LA EXPERIENCIA D'PELOS (75% Visual / 25% Copy)
+         ================================================================= -->
+    <section class="differentials" id="experiencia" aria-labelledby="diffHeading">
+      <div class="section-inner">
+        <div class="diff-header">
+          <h2 class="section-heading" id="diffHeading">El lujo cotidiano de sentirte increíble</h2>
+          <div class="segmented-tabs" role="tablist" aria-label="Pilares de la experiencia D'Pelos">
+            <button type="button" role="tab" aria-selected="true" data-diff="0">El ritual del lavado</button>
+            <button type="button" role="tab" aria-selected="false" data-diff="1">Piel descansada</button>
+            <button type="button" role="tab" aria-selected="false" data-diff="2">7 días a tu ritmo</button>
+            <button type="button" role="tab" aria-selected="false" data-diff="3">Brillo sin esfuerzo</button>
+          </div>
+        </div>
+
+        <div class="stage-75-25">
+          <div class="diff-canvas-frame" aria-live="polite">
+            <div class="diff-panel is-active" data-panel="0">
+              <img data-photo="hair_blow" alt="Lavado relajante, cepillado y brillo capilar L'Oréal Professionnel en D'Pelos Miraflores" />
+            </div>
+
+            <div class="diff-panel" data-panel="1">
+              <img data-photo="facial_blush" alt="Experiencia de masaje facial y cuidado de la piel en cabina tranquila" />
+            </div>
+
+            <div class="diff-panel" data-panel="2">
+              <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abierto todos los días de 10:00 AM a 9:00 PM">
+                <rect width="960" height="540" fill="#2d1118" />
+                <circle cx="480" cy="270" r="222" stroke="#fdf9f8" stroke-opacity="0.12" stroke-width="1" />
+                <circle cx="480" cy="270" r="170" stroke="#eac2c8" stroke-opacity="0.72" stroke-width="2" />
+                <circle cx="480" cy="270" r="118" stroke="#fdf9f8" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 7" />
+
+                <g font-family="Helvetica Neue, sans-serif" font-size="15" text-anchor="middle" fill="#fdf9f8">
+                  <circle cx="480" cy="100" r="7" fill="#eac2c8" /><text x="480" y="74">Lun</text>
+                  <circle cx="614" cy="164" r="7" fill="#eac2c8" /><text x="650" y="158">Mar</text>
+                  <circle cx="648" cy="308" r="7" fill="#eac2c8" /><text x="688" y="314">Mié</text>
+                  <circle cx="555" cy="424" r="7" fill="#eac2c8" /><text x="580" y="458">Jue</text>
+                  <circle cx="405" cy="424" r="7" fill="#eac2c8" /><text x="380" y="458">Vie</text>
+                  <circle cx="312" cy="308" r="7" fill="#eac2c8" /><text x="272" y="314">Sáb</text>
+                  <circle cx="346" cy="164" r="10" fill="#f4d6da" /><circle cx="346" cy="164" r="22" stroke="#f4d6da" stroke-opacity="0.5" stroke-width="1.2" /><text x="295" y="158" fill="#f4d6da" font-weight="600">Dom</text>
+                </g>
+
+                <text x="480" y="262" text-anchor="middle" fill="#fdf9f8" font-family="Didot, Georgia, serif" font-size="72" letter-spacing="-2">10 a 9</text>
+                <text x="480" y="304" text-anchor="middle" fill="#e5cfd2" font-family="Helvetica Neue, sans-serif" font-size="16">Todos los días · Efectivo, Yape y Plin</text>
+              </svg>
+            </div>
+
+            <div class="diff-panel" data-panel="3">
+              <img data-photo="salon_light" alt="Ambiente luminoso y cómodo de D'Pelos Salón y Spa" />
+            </div>
+          </div>
+
+          <div class="diff-copy-col">
+            <h3 class="diff-copy-title" id="diffTitle">Todo empieza cuando reclinas la cabeza</h3>
+            <p class="diff-copy-body" id="diffBody">El lavado no es un trámite previo: es tu respiro. Agua tibia, masaje craneal sin apuros y fórmulas L'Oréal Professionnel para un cabello suave y listo para brillar.</p>
+            <p class="diff-copy-meta tabular" id="diffMeta">Salón oficial L'Oréal Professionnel · Bótox desde S/ 99.90</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 3: GALERÍA VISUAL DE EXPERIENCIA (6 escenas)
+         ================================================================= -->
+    <section class="gallery-section" id="galeria" aria-labelledby="galleryHeading">
+      <div class="section-inner">
+        <div class="gallery-header">
+          <h2 class="section-heading" id="galleryHeading">El brillo, la calma y ese toque que enamora</h2>
+          <p class="gallery-sub">Cabello con vida propia, piel luminosa y detalles pensados para que disfrutes cada minuto desde el lavadero hasta el espejo final.</p>
+        </div>
+
+        <div class="mosaic-grid">
+          <div class="mosaic-item m-1"><img loading="lazy" data-photo="hair_blow" alt="Cepillado con cuerpo y brillo espejo en salón" /></div>
+          <div class="mosaic-item m-2"><img loading="lazy" data-photo="facial_mask" alt="Cuidado facial delicado y piel luminosa" /></div>
+          <div class="mosaic-item m-3"><img loading="lazy" data-photo="hair_waves" alt="Ondas suaves y peinado atractivo personalizado" /></div>
+          <div class="mosaic-item m-4"><img loading="lazy" data-photo="facial_candle" alt="Ritual relajante de spa facial con luz cálida" /></div>
+          <div class="mosaic-item m-5"><img loading="lazy" data-photo="salon_suite" alt="Interior moderno del salón de belleza" /></div>
+          <div class="mosaic-item m-6"><img loading="lazy" data-photo="barber_craft" alt="Área de barbería especializada" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         FRANJA DE OFERTA ESTRELLA: RITUAL BRILLO ESPEJO DESDE S/ 99.90
+         ================================================================= -->
+    <section class="offer-band" id="oferta" aria-labelledby="offerHeading">
+      <div class="section-inner">
+        <div class="offer-grid">
+          <div>
+            <h2 class="offer-heading" id="offerHeading">Tu primer capricho en D'Pelos: Bótox Capilar desde S/ 99.90</h2>
+            <p class="offer-body">Cierra los ojos en el lavadero, despídete del frizz miraflorino y sal con un cabello suave, liviano y con brillo espejo desde la primera sesión.</p>
+          </div>
+          <div class="offer-action">
+            <button type="button" class="btn-dark" id="offerBookBtn">
+              <span>Separar mi promo por WhatsApp</span>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M3 8h10M9.5 4.5L13 8l-3.5 3.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <p class="offer-note tabular">Todos los días 10 AM a 9 PM · Efectivo, Yape y Plin</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 4: SERVICIOS
+         ================================================================= -->
+    <section class="services" id="servicios" aria-labelledby="servicesHeading">
+      <div class="section-inner">
+        <div class="services-top">
+          <h2 class="section-heading" id="servicesHeading">Rituales creados para que salgas brillando</h2>
+          <div class="segmented-tabs-dark" role="tablist" aria-label="Categorías de servicio">
+            <button type="button" role="tab" aria-selected="true" data-cat="salon">Cabello &amp; Peinado</button>
+            <button type="button" role="tab" aria-selected="false" data-cat="facial">Estética facial</button>
+            <button type="button" role="tab" aria-selected="false" data-cat="barber">Barbería</button>
+          </div>
+        </div>
+
+        <div class="services-stage">
+          <div class="service-visual-box" id="serviceVisual" aria-hidden="true"></div>
+
+          <div class="service-menu">
+            <ul class="service-list" id="serviceList"></ul>
+            <div>
+              <p class="service-footnote">Cada cita comienza con un lavado sin prisas y asesoría a tu medida. Pagos fáciles con efectivo, Yape o Plin.</p>
+              <div style="margin-top: 1.35rem;">
+                <button type="button" class="btn-primary" id="servicesBookBtn">
+                  <span>Reservar mi engreimiento</span>
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M3 8h10M9.5 4.5L13 8l-3.5 3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 5: UBICACIÓN REAL EN GOOGLE MAPS
+         ================================================================= -->
+    <section class="visit" id="visitanos" aria-labelledby="visitHeading">
+      <div class="section-inner">
+        <h2 class="section-heading" id="visitHeading">Tu refugio en Miraflores</h2>
+
+        <div class="visit-grid">
+          <div class="map-stage">
+            <iframe
+              title="Mapa de Google Maps: D'Pelos en Av. República de Panamá 6132, Miraflores, Lima"
+              src="https://maps.google.com/maps?q=Av.+Rep%C3%BAblica+de+Panam%C3%A1+6132,+Miraflores,+Lima,+Per%C3%BA&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="visit-details">
+            <div class="info-block">
+              <p class="info-title">Dirección</p>
+              <p class="info-text">Av. República de Panamá 6132, Miraflores, Lima</p>
+              <p class="info-sub">A pocos minutos de Av. Benavides y Parque Reducto.</p>
+            </div>
+
+            <div class="info-block">
+              <p class="info-title">Horario de atención</p>
+              <p class="info-text tabular">Lunes a Domingo · 10:00 AM - 9:00 PM</p>
+              <p class="info-sub">Abierto los 7 días · 4.4 estrellas en Google.</p>
+            </div>
+
+            <div class="info-block">
+              <p class="info-title">Citas y consultas</p>
+              <p class="info-text tabular"><a href="https://wa.me/51934539106" target="_blank" rel="noopener noreferrer">WhatsApp: +51 934 539 106</a></p>
+              <p class="info-sub tabular">Teléfono salón: <a href="tel:+5112411379">(01) 241-1379</a> · Efectivo, Yape y Plin</p>
+            </div>
+
+            <div class="social-row">
+              <a href="https://maps.google.com/?q=Av.+Rep%C3%BAblica+de+Panam%C3%A1+6132,+Miraflores,+Lima" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+              <a href="https://salones-es.lorealprofessionnel.com/56173-peluqueria-d-pelos" target="_blank" rel="noopener noreferrer">L'Oréal Professionnel</a>
+              <a href="https://www.facebook.com/DPelosSalon/" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a href="https://www.instagram.com/dpelos.salonspa/" target="_blank" rel="noopener noreferrer">Instagram Salón</a>
+              <a href="https://www.instagram.com/dpelos.barbershop/" target="_blank" rel="noopener noreferrer">Instagram Barbería</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 755" fill="none" role="img" aria-label="D'Pelos Salón y Spa">
+  <g transform="translate(0.000000,600.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M3165 5594 c-100 -8 -188 -25 -257 -49 -39 -14 -121 -31 -182 -39
+-120 -16 -146 -23 -216 -61 -25 -13 -76 -29 -113 -35 -51 -9 -77 -20 -107 -45
+-22 -18 -67 -42 -101 -54 -34 -11 -77 -32 -95 -46 -19 -15 -60 -35 -91 -46
+-35 -12 -74 -35 -98 -58 -22 -21 -56 -47 -75 -56 -19 -10 -57 -36 -83 -59
+-289 -246 -501 -463 -552 -566 -9 -19 -30 -48 -46 -65 -15 -16 -40 -57 -54
+-90 -15 -33 -42 -76 -60 -96 -18 -20 -40 -61 -50 -90 -10 -30 -33 -79 -51
+-109 -18 -30 -36 -68 -40 -85 -3 -16 -24 -66 -45 -111 -22 -46 -45 -116 -54
+-160 -17 -93 -45 -208 -75 -319 -44 -159 -26 -846 26 -984 29 -78 41 -125 55
+-229 7 -50 20 -94 38 -127 16 -27 36 -77 45 -110 10 -33 31 -81 47 -106 16
+-26 41 -75 54 -110 14 -35 36 -74 49 -88 14 -15 38 -55 54 -91 16 -36 39 -74
+51 -84 12 -11 31 -36 43 -55 46 -77 148 -205 225 -281 128 -127 231 -217 317
+-277 21 -16 56 -45 78 -65 21 -21 58 -48 81 -59 23 -12 59 -35 80 -51 21 -17
+61 -39 89 -50 29 -11 66 -32 84 -47 18 -16 54 -37 80 -46 27 -10 72 -33 99
+-51 37 -24 69 -35 125 -43 53 -8 103 -25 170 -57 90 -44 100 -47 190 -50 52
+-1 124 -7 160 -13 36 -6 95 -11 133 -11 50 0 84 -7 130 -26 82 -35 180 -36
+252 -4 36 15 83 24 165 31 347 26 410 36 470 76 20 12 78 32 129 43 53 11 115
+32 144 49 29 16 77 36 107 44 37 11 67 28 90 52 19 19 59 44 89 56 30 11 72
+36 93 55 21 18 58 43 83 55 25 12 51 29 58 39 11 15 66 56 164 121 13 9 52 44
+86 77 34 34 98 94 142 134 44 40 94 93 110 118 17 25 60 83 97 129 37 46 81
+111 99 145 18 34 47 82 65 108 18 27 38 65 44 85 7 21 28 58 47 83 18 24 40
+69 49 100 20 73 31 98 60 141 19 28 28 61 39 142 10 73 23 128 44 175 41 94
+48 135 62 362 14 223 14 222 -1 470 -14 237 -35 381 -66 443 -14 26 -31 86
+-40 134 -9 55 -25 105 -44 137 -15 28 -36 80 -45 116 -9 38 -31 88 -54 120
+-20 30 -45 77 -55 103 -10 26 -28 60 -41 75 -12 15 -34 51 -48 79 -14 29 -39
+65 -57 80 -18 15 -41 47 -52 72 -10 24 -34 61 -53 82 -19 21 -41 50 -49 66 -9
+15 -50 60 -91 98 -41 39 -108 102 -149 141 -68 65 -125 112 -282 229 -29 22
+-68 52 -86 66 -18 14 -52 33 -75 42 -24 9 -61 30 -84 46 -22 17 -64 37 -93 45
+-29 9 -79 34 -112 56 -44 29 -78 43 -125 51 -37 7 -90 26 -127 46 -50 28 -79
+36 -155 44 -50 6 -124 21 -164 35 -39 13 -82 24 -95 24 -13 0 -55 7 -93 16
+-69 15 -397 27 -510 18z m522 -143 c22 -6 66 -15 99 -20 210 -31 302 -53 379
+-91 44 -22 106 -46 137 -55 31 -8 69 -26 85 -39 38 -32 59 -41 121 -56 33 -7
+69 -25 94 -47 23 -19 62 -45 88 -58 165 -83 585 -459 700 -625 13 -19 36 -50
+52 -68 15 -18 34 -48 42 -66 8 -19 30 -51 49 -72 19 -22 42 -61 51 -89 15 -47
+26 -67 70 -129 10 -15 27 -56 37 -92 10 -36 27 -80 39 -97 36 -57 50 -95 60
+-165 5 -38 25 -121 44 -183 45 -148 53 -198 67 -387 19 -273 -4 -560 -60 -745
+-29 -94 -45 -176 -56 -280 -5 -48 -13 -65 -45 -102 -25 -29 -40 -58 -45 -87
+-10 -58 -28 -100 -63 -145 -16 -21 -38 -61 -50 -90 -11 -29 -49 -89 -84 -134
+-35 -44 -79 -107 -98 -139 -19 -31 -51 -77 -70 -100 -49 -60 -269 -280 -280
+-280 -5 0 -29 -20 -52 -44 -41 -42 -94 -83 -183 -142 -22 -15 -58 -44 -81 -64
+-22 -21 -58 -43 -80 -50 -21 -7 -55 -24 -74 -39 -51 -40 -56 -42 -123 -57 -36
+-9 -77 -27 -97 -43 -52 -41 -72 -50 -152 -65 -41 -8 -91 -24 -112 -37 -55 -32
+-179 -58 -338 -70 -91 -6 -164 -18 -219 -34 -118 -36 -266 -35 -367 0 -56 19
+-106 27 -220 35 -161 10 -247 27 -320 64 -26 13 -74 29 -107 36 -76 16 -129
+36 -180 70 -22 15 -62 35 -89 46 -28 10 -70 32 -95 49 -25 17 -67 39 -92 48
+-25 10 -64 32 -85 51 -21 18 -57 42 -80 54 -22 11 -47 28 -55 38 -8 9 -36 34
+-64 54 -84 62 -179 145 -250 219 -16 17 -47 49 -68 70 -21 22 -51 60 -67 85
+-16 25 -34 46 -39 46 -6 0 -28 26 -50 58 -21 32 -46 64 -56 72 -9 7 -28 37
+-42 64 -14 28 -38 66 -54 83 -15 18 -37 63 -49 102 -11 38 -27 74 -36 82 -25
+20 -61 91 -69 133 -3 22 -20 65 -35 97 -16 31 -41 108 -55 170 -14 63 -37 148
+-50 189 -68 206 -77 867 -15 1028 11 30 34 115 51 190 20 88 41 155 59 187 16
+28 36 80 46 118 10 40 28 82 46 105 40 49 53 77 68 141 8 34 25 67 45 90 18
+20 44 59 58 86 14 28 62 89 106 138 45 48 81 92 81 97 0 25 424 420 450 420 5
+0 34 22 63 48 34 31 70 53 100 62 28 7 65 29 89 51 28 25 55 40 82 45 48 8 69
+17 116 55 20 16 59 33 89 40 30 6 100 31 155 54 264 112 905 177 1133 116z"/>
+<path d="M3065 5171 c-72 -44 -218 -306 -254 -456 -7 -27 -27 -77 -46 -110
+-19 -34 -36 -83 -40 -114 -9 -63 -45 -110 -133 -167 -214 -140 -290 -185 -372
+-224 -284 -134 -296 -176 -110 -380 105 -116 111 -140 64 -253 -50 -118 -43
+-256 20 -402 45 -105 33 -194 -37 -278 -60 -73 -62 -160 -5 -233 24 -29 158
+-95 246 -120 161 -44 798 -45 962 0 129 35 353 117 412 150 77 43 118 47 118
+13 0 -31 -23 -61 -67 -88 -21 -12 -54 -37 -74 -54 -20 -18 -58 -40 -85 -50
+-27 -10 -88 -35 -136 -57 -79 -35 -106 -42 -266 -62 -174 -22 -222 -35 -222
+-58 0 -28 55 -100 98 -130 134 -91 208 -187 288 -374 65 -154 86 -386 44 -496
+-37 -97 -22 -143 45 -141 104 3 362 247 484 457 13 22 41 70 62 106 110 187
+161 406 163 705 1 247 -4 295 -49 443 -48 155 -67 191 -133 254 -255 243 -499
+518 -540 608 -14 30 -34 67 -44 82 -38 55 -126 265 -146 348 -11 47 -36 144
+-55 215 -46 168 -83 540 -73 729 5 103 4 122 -11 138 -21 23 -70 23 -108 -1z"/>
+<path d="M2221 4941 c-21 -21 -44 -31 -81 -36 -35 -5 -62 -16 -83 -35 -18 -15
+-57 -42 -87 -60 -147 -86 -339 -301 -394 -440 -10 -25 -30 -65 -46 -90 -31
+-50 -37 -67 -80 -256 -17 -75 -30 -160 -30 -198 0 -146 63 -499 111 -618 12
+-29 32 -89 44 -133 12 -44 36 -107 52 -140 17 -33 40 -91 53 -130 12 -38 38
+-98 57 -133 19 -34 43 -88 54 -120 11 -31 30 -73 43 -92 33 -51 231 -455 257
+-525 12 -33 37 -79 55 -103 21 -28 37 -64 44 -100 24 -121 65 -187 112 -180
+46 6 15 275 -45 395 -14 27 -35 80 -47 118 -13 39 -38 97 -56 130 -17 33 -38
+78 -44 100 -7 22 -26 61 -42 87 -16 25 -39 73 -53 105 -13 32 -35 78 -49 103
+-14 25 -35 73 -46 108 -11 35 -34 83 -51 109 -18 25 -40 78 -51 120 -10 42
+-34 112 -53 157 -46 111 -113 360 -130 481 -48 345 0 618 143 828 16 23 41 65
+55 92 29 58 255 288 311 317 19 10 45 35 57 56 12 20 36 46 53 57 17 11 32 28
+34 38 5 27 -33 21 -67 -12z"/>
+<path d="M4650 4845 c0 -23 47 -95 99 -148 25 -27 69 -73 96 -101 28 -29 73
+-84 100 -121 28 -38 66 -87 86 -109 20 -23 44 -57 54 -76 10 -19 31 -51 46
+-70 28 -35 71 -107 138 -230 19 -36 49 -84 67 -106 20 -27 39 -72 53 -125 12
+-46 36 -106 53 -134 18 -30 36 -81 45 -125 9 -41 31 -109 50 -150 19 -41 43
+-113 54 -160 43 -183 99 -176 107 14 4 89 1 107 -26 195 -17 53 -41 141 -53
+196 -11 55 -32 125 -46 155 -14 30 -31 75 -39 100 -7 25 -31 74 -52 110 -22
+36 -45 82 -52 103 -6 21 -26 57 -44 80 -18 24 -45 63 -59 88 -15 24 -40 58
+-58 74 -17 17 -38 44 -46 60 -35 66 -278 333 -356 390 -112 81 -217 125 -217
+90z"/>
+<path d="M3424 4768 c-13 -40 -7 -130 14 -233 11 -55 28 -145 38 -200 13 -77
+26 -117 59 -180 24 -45 48 -101 55 -126 6 -24 26 -69 44 -99 19 -30 44 -75 56
+-100 12 -25 36 -63 52 -85 16 -22 43 -63 61 -92 84 -136 435 -490 561 -566 17
+-11 47 -34 66 -53 19 -18 55 -40 79 -49 24 -8 59 -28 77 -45 19 -17 56 -41 82
+-55 26 -14 62 -35 79 -46 37 -23 73 -18 73 11 0 24 -99 138 -144 165 -19 11
+-57 41 -84 65 -28 25 -77 65 -109 89 -77 59 -433 421 -464 472 -13 22 -39 64
+-58 92 -18 29 -60 98 -92 155 -32 57 -73 124 -90 149 -18 26 -47 81 -65 124
+-18 43 -44 95 -57 116 -14 21 -31 65 -37 98 -25 128 -33 154 -81 260 -71 156
+-71 155 -90 155 -10 0 -21 -10 -25 -22z"/>
+<path d="M3736 4755 c-11 -31 -6 -78 18 -154 13 -42 29 -111 34 -153 7 -58 17
+-89 40 -125 17 -26 40 -80 51 -120 12 -40 32 -85 45 -100 13 -15 35 -50 49
+-78 14 -27 39 -68 57 -90 18 -22 40 -56 50 -75 11 -19 33 -51 50 -70 17 -19
+39 -51 50 -70 44 -85 260 -309 336 -348 21 -11 54 -32 73 -46 39 -29 71 -34
+71 -11 0 26 -90 148 -171 231 -43 45 -79 86 -79 91 0 5 -19 29 -42 53 -23 25
+-50 64 -60 87 -10 23 -29 55 -41 70 -13 15 -34 46 -47 68 -13 22 -36 55 -52
+73 -15 18 -39 54 -52 80 -13 26 -38 64 -54 85 -17 21 -41 68 -53 105 -12 37
+-37 88 -54 114 -18 26 -38 71 -45 100 -14 59 -34 104 -59 131 -9 10 -32 51
+-51 90 -36 73 -53 90 -64 62z"/>
+<path d="M4064 4668 c4 -13 16 -63 27 -113 11 -50 31 -107 45 -128 14 -22 32
+-57 40 -79 8 -22 30 -58 49 -80 20 -21 47 -64 60 -94 14 -31 38 -72 55 -90 16
+-19 38 -51 49 -72 10 -21 60 -84 110 -140 50 -57 91 -107 91 -111 0 -4 16 -25
+37 -47 20 -21 51 -59 70 -83 66 -85 108 -137 153 -187 73 -83 167 -207 218
+-291 27 -43 63 -101 80 -129 18 -29 41 -76 51 -106 10 -29 30 -77 45 -106 43
+-85 106 -271 121 -361 33 -187 15 -459 -39 -581 -19 -41 -41 -100 -51 -130 -9
+-30 -27 -75 -39 -100 -13 -25 -28 -66 -35 -91 -7 -26 -31 -68 -52 -94 -42 -50
+-49 -82 -22 -92 17 -6 30 6 76 74 12 17 61 75 109 127 59 66 92 111 103 144 9
+26 34 83 55 127 82 173 123 547 81 745 -11 52 -21 105 -21 118 0 13 -12 58
+-26 100 -92 276 -183 414 -485 741 -64 69 -134 147 -155 173 -22 26 -106 124
+-189 218 -239 275 -303 355 -361 456 -16 30 -44 69 -61 86 -17 18 -45 61 -62
+95 -38 77 -144 161 -127 101z"/>
+<path d="M1117 3553 c-8 -16 -17 -41 -21 -58 -4 -16 -23 -64 -41 -105 -80
+-179 -94 -661 -25 -910 11 -41 29 -113 40 -160 11 -47 25 -107 31 -135 7 -27
+27 -84 45 -125 18 -41 37 -93 43 -115 6 -22 24 -58 39 -80 16 -22 37 -63 46
+-91 10 -30 31 -64 52 -85 20 -19 49 -60 65 -92 30 -59 109 -129 139 -124 30 5
+-2 117 -60 206 -22 33 -46 84 -55 113 -8 29 -31 75 -50 103 -21 29 -47 86 -62
+135 -14 47 -36 121 -50 165 -47 154 -113 519 -124 690 -12 176 -8 251 22 489
+16 119 18 165 10 182 -14 31 -27 30 -44 -3z"/>
+<path d="M1323 2973 c-48 -41 -54 -94 -38 -316 14 -199 23 -241 69 -348 8 -20
+24 -81 36 -137 19 -97 94 -268 157 -359 11 -15 26 -43 33 -62 8 -19 29 -54 47
+-77 17 -24 44 -62 59 -86 80 -126 264 -283 264 -225 0 27 -52 143 -80 177 -15
+20 -39 59 -54 88 -15 29 -42 73 -61 98 -19 25 -35 50 -35 56 0 6 -20 49 -44
+97 -24 47 -47 97 -51 111 -4 14 -27 66 -51 115 -30 61 -49 117 -59 174 -8 47
+-31 122 -50 168 -28 64 -38 105 -46 181 -18 186 -41 322 -58 343 -16 20 -17
+20 -38 2z"/>
+<path d="M4486 2774 c-18 -17 -20 -59 -6 -119 21 -93 31 -310 21 -455 -20
+-292 -149 -612 -325 -808 -31 -35 -67 -80 -80 -100 -28 -44 -61 -74 -136 -127
+-30 -22 -77 -58 -104 -82 -26 -24 -53 -43 -60 -43 -7 0 -52 -23 -101 -51 -50
+-29 -119 -62 -155 -74 -36 -12 -92 -36 -125 -53 -40 -20 -113 -41 -210 -62
+-186 -39 -361 -88 -376 -106 -47 -57 116 -80 281 -38 30 7 112 20 181 28 102
+12 137 20 186 45 33 16 98 39 144 51 46 12 104 34 129 50 25 16 70 40 100 54
+30 13 91 52 135 85 44 34 102 78 129 99 140 105 306 306 391 472 10 19 31 52
+47 72 16 20 44 81 62 135 19 54 43 123 54 153 40 109 54 382 33 659 -8 104 -8
+104 -73 167 -70 68 -109 81 -142 48z"/>
+<path d="M4920 2420 c-7 -17 -12 -67 -11 -116 2 -200 -39 -529 -74 -592 -15
+-26 -35 -80 -45 -121 -11 -42 -33 -95 -53 -125 -18 -28 -42 -73 -52 -101 -38
+-104 -211 -300 -397 -450 -20 -16 -51 -49 -67 -72 -17 -23 -49 -52 -71 -63
+-50 -26 -51 -53 -3 -58 22 -2 43 5 71 25 22 16 58 35 81 43 23 7 58 28 79 45
+20 17 62 48 92 67 60 38 250 219 250 237 0 7 19 33 43 59 46 50 112 167 196
+349 45 96 53 125 62 205 5 51 16 126 25 167 49 223 -61 659 -126 501z"/>
+<path d="M3108 1593 c-24 -56 -247 -293 -287 -307 -47 -16 -66 -38 -45 -53 30
+-22 65 -14 174 40 85 42 111 60 135 94 17 24 45 64 64 90 44 61 58 113 41 153
+-20 49 -56 41 -82 -17z"/>
+</g>
+  <text x="330.0" y="712.0" text-anchor="middle" fill="currentColor" font-family="'Helvetica Neue', 'Futura', 'Montserrat', Arial, sans-serif" font-size="88" font-weight="500" letter-spacing="18">D&#39;PELOS</text>
+</svg>
+      </div>
+      <span>Av. República de Panamá 6132, Miraflores · Salón oficial L'Oréal Professionnel</span>
+      <span>Yape, Plin y efectivo · Lunes a Domingo 10 AM - 9 PM</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Drawer -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-drawer">
+      <div class="modal-top">
+        <h2 class="modal-heading" id="modalHeading">Separa tu momento en D'Pelos</h2>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="field">
+          <label for="bookService">Ritual o servicio</label>
+          <select id="bookService" required>
+            <option value="Ritual Brillo Espejo: Bótox Capilar (desde S/ 99.90)">Ritual Brillo Espejo: Bótox Capilar (desde S/ 99.90)</option>
+            <option value="Lavado spa + Cepillado u ondas con movimiento">Lavado spa + Cepillado u ondas con movimiento</option>
+            <option value="Coloración INOA sin amoníaco (L'Oréal Professionnel)">Coloración INOA sin amoníaco (L'Oréal Professionnel)</option>
+            <option value="Balayage y diseño de luz personalizado">Balayage y diseño de luz personalizado</option>
+            <option value="Hidro Facial y piel luminosa">Hidro Facial y piel luminosa</option>
+            <option value="Doble engreimiento: Cabello + Estética facial">Doble engreimiento: Cabello + Estética facial</option>
+            <option value="Barbería: corte y ritual de barba">Barbería: corte y ritual de barba</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="bookDay">Día preferido</label>
+            <select id="bookDay" required>
+              <option value="Lunes">Lunes</option>
+              <option value="Martes">Martes</option>
+              <option value="Miércoles">Miércoles</option>
+              <option value="Jueves">Jueves</option>
+              <option value="Viernes">Viernes</option>
+              <option value="Sábado">Sábado</option>
+              <option value="Domingo">Domingo</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bookTime">Horario (10 AM - 9 PM)</label>
+            <select id="bookTime" required>
+              <option value="Mañana (10:00 AM - 1:00 PM)">Mañana (10 AM - 1 PM)</option>
+              <option value="Tarde (1:00 PM - 5:00 PM)">Tarde (1 PM - 5 PM)</option>
+              <option value="Noche (5:00 PM - 9:00 PM)">Noche (5 PM - 9 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bookName">Tu nombre</label>
+          <input type="text" id="bookName" required placeholder="Ej. Camila Rojas" />
+        </div>
+
+        <div class="field">
+          <label for="bookPhone">Celular / WhatsApp</label>
+          <input type="tel" id="bookPhone" required placeholder="999 000 000" />
+        </div>
+
+        <button type="submit" class="btn-primary booking-submit">Confirmar mi ritual por WhatsApp</button>
+      </form>
+
+      <div class="booking-confirmation" id="bookingConfirmation" role="status"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const PHOTOS = {"hair_blow": "./assets/img/hair_blow.jpg", "facial_blush": "./assets/img/facial_blush.jpg", "salon_light": "./assets/img/salon_light.jpg", "facial_mask": "./assets/img/facial_mask.jpg", "hair_waves": "./assets/img/hair_waves.jpg", "facial_candle": "./assets/img/facial_candle.jpg", "salon_suite": "./assets/img/salon_suite.jpg", "barber_craft": "./assets/img/barber_craft.jpg"};
+      const heroVideos = Array.from(document.querySelectorAll('video[data-video]'));
+      heroVideos.forEach((vid, idx) => {
+        vid.muted = true;
+        vid.defaultMuted = true;
+        vid.playsInline = true;
+        vid.loop = true;
+        if (idx === 0) {
+          const p = vid.play();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        }
+      });
+
+      document.querySelectorAll('[data-photo]').forEach((el) => {
+        el.src = PHOTOS[el.dataset.photo];
+      });
+
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* 1. TALL HERO SCROLL CHOREOGRAPHY */
+      const tallHero = document.getElementById('inicio');
+      const bgLayers = Array.from(document.querySelectorAll('.hero-bg-layer'));
+      const railButtons = Array.from(document.querySelectorAll('[data-jump]'));
+      const heroTitle = document.getElementById('heroTitle');
+      const heroCopy = document.getElementById('heroCopy');
+      const heroCtaText = document.getElementById('heroCtaText');
+      const heroLogo = document.getElementById('heroLogo');
+      const header = document.getElementById('siteHeader');
+
+      const heroChapters = [
+        {
+          title: 'Cierra los ojos. Sal robando miradas.',
+          copy: "Del placer de un lavado sin apuros a un peinado irresistible en Miraflores, con fórmulas L'Oréal Professionnel y Redken.",
+          cta: 'Reservar mi ritual'
+        },
+        {
+          title: 'Movimiento, brillo y cero frizz.',
+          copy: 'Ondas sueltas, balayage luminoso y Bótox Capilar desde S/ 99.90 pensados para resistir la humedad miraflorina.',
+          cta: 'Separar Bótox S/ 99.90'
+        },
+        {
+          title: 'Ese momento que desconecta todo.',
+          copy: 'Limpieza ultrasónica, hidro faciales y fototerapia LED en cabina tranquila para renovar tu piel sin apuros.',
+          cta: 'Quiero mi pausa'
+        },
+        {
+          title: 'Un capricho que cabe en tu semana.',
+          copy: 'Te esperamos en Av. República de Panamá 6132, Miraflores, de lunes a domingo hasta las 9 PM.',
+          cta: 'Agendar mi cita hoy'
+        }
+      ];
+
+      let currentSlide = 0;
+
+      function setHeroSlide(index) {
+        if (index === currentSlide) return;
+        currentSlide = index;
+        bgLayers.forEach((layer, i) => {
+          const active = i === index;
+          layer.classList.toggle('is-active', active);
+          const v = layer.querySelector('video');
+          if (v) {
+            if (active) {
+              const p = v.play();
+              if (p && typeof p.catch === 'function') p.catch(() => {});
+            } else {
+              v.pause();
+            }
+          }
+        });
+        railButtons.forEach((btn, i) => btn.setAttribute('aria-current', String(i === index)));
+
+        const ch = heroChapters[index];
+        heroTitle.textContent = ch.title;
+        heroCopy.textContent = ch.copy;
+        heroCtaText.textContent = ch.cta;
+      }
+
+      let autoCyclePaused = false;
+      function onScroll() {
+        header.classList.toggle('is-scrolled', window.scrollY > 40);
+
+        const rect = tallHero.getBoundingClientRect();
+        const scrollable = Math.max(tallHero.offsetHeight - window.innerHeight, 1);
+        const progress = Math.min(Math.max(-rect.top / scrollable, 0), 1);
+
+        if (window.scrollY > 80) {
+          autoCyclePaused = true;
+          const nextIndex = progress < 0.25 ? 0 : progress < 0.52 ? 1 : progress < 0.78 ? 2 : 3;
+          setHeroSlide(nextIndex);
+        } else {
+          autoCyclePaused = false;
+        }
+
+        const logoScale = 1 - progress * 0.08;
+        heroLogo.style.transform = `scale(${logoScale.toFixed(3)})`;
+      }
+
+      setInterval(() => {
+        if (!autoCyclePaused && window.scrollY <= 80) {
+          setHeroSlide((currentSlide + 1) % heroChapters.length);
+        }
+      }, 4800);
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      railButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.jump);
+          const scrollable = Math.max(tallHero.offsetHeight - window.innerHeight, 1);
+          const targets = [0, 0.38, 0.65, 0.92];
+          window.scrollTo({ top: tallHero.offsetTop + scrollable * targets[idx], behavior: reducedMotion ? 'auto' : 'smooth' });
+          setHeroSlide(idx);
+        });
+      });
+
+      /* 2. DIFFERENTIALS INTERACTION */
+      const diffs = [
+        {
+          title: 'Todo empieza cuando reclinas la cabeza',
+          body: "El lavado no es un trámite previo: es tu respiro. Agua tibia, masaje craneal sin apuros y fórmulas L'Oréal Professionnel para un cabello suave y listo para brillar.",
+          meta: "Salón oficial L'Oréal Professionnel · Bótox desde S/ 99.90"
+        },
+        {
+          title: 'Desconecta del tráfico y despierta tu piel',
+          body: 'Hidro faciales, masajes relajantes, exfoliación suave y drenaje linfático en cabina tranquila para salir con el rostro fresco y luminoso.',
+          meta: 'Estética facial delicada en el mismo espacio'
+        },
+        {
+          title: 'Tu capricho espontáneo, incluso después de la oficina',
+          body: '¿Cena de último minuto en Miraflores o domingo de engreimiento? Te esperamos todos los días de 10:00 AM a 9:00 PM en horario corrido.',
+          meta: 'Abierto los 7 días · Efectivo, Yape y Plin'
+        },
+        {
+          title: 'Peinados que se sienten, se mueven y se notan',
+          body: 'Adiós al frizz de la humedad costera. Creamos ondas sueltas, cepillados con cuerpo y coloración INOA sin amoníaco que lucen impecables horas después.',
+          meta: 'Av. República de Panamá 6132, Miraflores'
+        }
+      ];
+
+      document.querySelectorAll('[data-diff]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.diff);
+          const item = diffs[idx];
+          document.getElementById('diffTitle').textContent = item.title;
+          document.getElementById('diffBody').textContent = item.body;
+          document.getElementById('diffMeta').textContent = item.meta;
+          document.querySelectorAll('.diff-panel').forEach((panel) => {
+            panel.classList.toggle('is-active', Number(panel.dataset.panel) === idx);
+          });
+          document.querySelectorAll('[data-diff]').forEach((t) => {
+            t.setAttribute('aria-selected', String(Number(t.dataset.diff) === idx));
+          });
+        });
+      });
+
+      /* 3. SERVICES MENU */
+      const serviceData = {
+        salon: {
+          photoKey: 'hair_waves',
+          alt: "Estilismo y peinado con movimiento en D'Pelos Miraflores",
+          items: [
+            { name: 'Ritual Brillo Espejo (Bótox Capilar)', detail: 'Desde S/ 99.90' },
+            { name: 'Lavado spa relajante + Cepillado u ondas', detail: 'Movimiento sin frizz' },
+            { name: "Coloración INOA sin amoníaco (L'Oréal)", detail: 'Color sedoso y seguro' },
+            { name: 'Balayage y diseño de luz a tu rostro', detail: 'Diagnóstico previo' },
+            { name: 'Pro-keratina y nutrición profunda', detail: 'Adiós humedad costera' }
+          ]
+        },
+        facial: {
+          photoKey: 'facial_candle',
+          alt: "Ritual relajante de estética facial en D'Pelos",
+          items: [
+            { name: 'Hidro Facial de hidratación profunda', detail: 'Piel fresca y luminosa' },
+            { name: 'Doble engreimiento: cabello + facial', detail: 'En una sola visita' },
+            { name: 'Masajes faciales revitalizantes', detail: 'Calma y firmeza' },
+            { name: 'Exfoliación y drenaje linfático facial', detail: 'Efecto rostro descansado' }
+          ]
+        },
+        barber: {
+          photoKey: 'barber_craft',
+          alt: "Corte de precisión y perfilado de barba en D'Pelos Barbershop",
+          items: [
+            { name: 'Corte fade y degradado de precisión', detail: 'Acabado limpio' },
+            { name: 'Corte clásico de caballero', detail: 'Tijera y máquina' },
+            { name: 'Perfilado y ritual de barba con navaja', detail: 'Toalla y detalle' },
+            { name: 'Sesión completa: corte + barba + lavado', detail: 'Estilo impecable' }
+          ]
+        }
+      };
+
+      function renderServices(cat) {
+        const data = serviceData[cat];
+        const vis = document.getElementById('serviceVisual');
+        vis.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = PHOTOS[data.photoKey];
+        img.alt = data.alt;
+        vis.appendChild(img);
+        document.getElementById('serviceList').innerHTML = data.items
+          .map(
+            (item) => `
+              <li class="service-item">
+                <span class="service-name">${item.name}</span>
+                <span class="service-detail tabular">${item.detail}</span>
+              </li>`
+          )
+          .join('');
+        document.querySelectorAll('[data-cat]').forEach((btn) => {
+          btn.setAttribute('aria-selected', String(btn.dataset.cat === cat));
+        });
+      }
+
+      document.querySelectorAll('[data-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => renderServices(btn.dataset.cat));
+      });
+      renderServices('salon');
+
+      /* 4. BOOKING DRAWER */
+      const modal = document.getElementById('bookingModal');
+      const form = document.getElementById('bookingForm');
+      const confirmation = document.getElementById('bookingConfirmation');
+      const serviceSelect = document.getElementById('bookService');
+
+      function openModal(presetIndex) {
+        if (typeof presetIndex === 'number' && serviceSelect.options[presetIndex]) {
+          serviceSelect.selectedIndex = presetIndex;
+        }
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('headerBookBtn').addEventListener('click', () => openModal());
+      document.getElementById('heroBookBtn').addEventListener('click', () => openModal());
+      document.getElementById('offerBookBtn').addEventListener('click', () => openModal(0));
+      document.getElementById('servicesBookBtn').addEventListener('click', () => openModal());
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal(); });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('bookName').value.trim();
+        const svc = serviceSelect.value;
+        const day = document.getElementById('bookDay').value;
+        const time = document.getElementById('bookTime').value;
+        const msg = encodeURIComponent(`Hola D'Pelos Miraflores, soy ${name}. Quiero separar mi cita para ${svc} el día ${day} en el horario ${time}.`);
+        const waUrl = `https://wa.me/51934539106?text=${msg}`;
+        confirmation.innerHTML = `Listo, ${name}. Tu solicitud para <strong>${svc}</strong> (${day}, ${time}) está preparada. <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 600;">Abrir WhatsApp ahora</a> o llama al (01) 241-1379.`;
+        confirmation.classList.add('is-visible');
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
